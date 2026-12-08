@@ -2624,8 +2624,11 @@
     function filtrarTabela(filtro) {
         const hoje = new Date();
         hoje.setHours(0, 0, 0, 0);
-        const semana = new Date(hoje);
-        semana.setDate(semana.getDate() + 7);
+        // Semana de calendário: segunda a domingo
+        const inicioSemana = new Date(hoje);
+        inicioSemana.setDate(inicioSemana.getDate() - ((hoje.getDay() + 6) % 7));
+        const semana = new Date(inicioSemana);
+        semana.setDate(semana.getDate() + 6);
 
         const empSel = document.getElementById('dash-empresa-sel');
         const empFiltro = empSel ? empSel.value : 'todas';
@@ -2666,7 +2669,7 @@
         case 'semana':
             filtrados = pendentes.filter(c => {
                 const v = new Date(c.vencimento + 'T00:00:00');
-                return v >= hoje && v <= semana;
+                return v >= inicioSemana && v <= semana;
             });
             break;
         case 'atrasados':
@@ -2687,8 +2690,11 @@
         popularMesesDashboard();
         const hoje = new Date();
         hoje.setHours(0, 0, 0, 0);
-        const semana = new Date(hoje);
-        semana.setDate(semana.getDate() + 7);
+        // Semana de calendário: segunda a domingo
+        const inicioSemana = new Date(hoje);
+        inicioSemana.setDate(inicioSemana.getDate() - ((hoje.getDay() + 6) % 7));
+        const semana = new Date(inicioSemana);
+        semana.setDate(semana.getDate() + 6);
 
         const empSel = document.getElementById('dash-empresa-sel');
         const empFiltro = empSel ? empSel.value : 'todas';
@@ -2716,7 +2722,7 @@
                 totalHoje += c.valor;
                 countHoje++;
             }
-            if (v >= hoje && v <= semana) {
+            if (v >= inicioSemana && v <= semana) {
                 totalSemana += c.valor;
                 countSemana++;
             }
@@ -3111,8 +3117,11 @@
     function abrirBoletos(nomeEmpresa) {
         const hoje = new Date();
         hoje.setHours(0, 0, 0, 0);
-        const semana = new Date(hoje);
-        semana.setDate(semana.getDate() + 7);
+        // Semana de calendário: segunda a domingo
+        const inicioSemana = new Date(hoje);
+        inicioSemana.setDate(inicioSemana.getDate() - ((hoje.getDay() + 6) % 7));
+        const semana = new Date(inicioSemana);
+        semana.setDate(semana.getDate() + 6);
 
         const pendentes = DADOS.contas
         .filter(c => c.empresa === nomeEmpresa && c.status !== 'Pago' && c.status !== 'Cancelado')
@@ -3397,8 +3406,11 @@
     function renderAlertas() {
         const hoje = new Date();
         hoje.setHours(0, 0, 0, 0);
-        const semana = new Date(hoje);
-        semana.setDate(semana.getDate() + 7);
+        // Semana de calendário: segunda a domingo
+        const inicioSemana = new Date(hoje);
+        inicioSemana.setDate(inicioSemana.getDate() - ((hoje.getDay() + 6) % 7));
+        const semana = new Date(inicioSemana);
+        semana.setDate(semana.getDate() + 6);
 
         const atrasados = DADOS.contas.filter(c => {
             if (c.status === 'Pago' || c.status === 'Cancelado')
@@ -3563,13 +3575,16 @@
     function enviarResumoSemanal() {
         const hoje = new Date();
         hoje.setHours(0, 0, 0, 0);
-        const semana = new Date(hoje);
-        semana.setDate(semana.getDate() + 7);
+        // Semana de calendário: segunda a domingo
+        const inicioSemana = new Date(hoje);
+        inicioSemana.setDate(inicioSemana.getDate() - ((hoje.getDay() + 6) % 7));
+        const semana = new Date(inicioSemana);
+        semana.setDate(semana.getDate() + 6);
         const pendentes = DADOS.contas.filter(c => {
             if (c.status === 'Pago' || c.status === 'Cancelado')
                 return false;
             const v = new Date(c.vencimento + 'T00:00:00');
-            return v >= hoje && v <= semana;
+            return v >= inicioSemana && v <= semana;
         });
 
         let msg = `📅 *Resumo semanal — ${hoje.toLocaleDateString('pt-BR', {day: '2-digit',month: 'short'})}*\n\n`;
