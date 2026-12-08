@@ -2295,6 +2295,388 @@
         #page-produtividade .data-table {
             display: table;
         }
+    }/* ─── IMPORTAÇÕES ─────────────────────────────────────── */
+
+    .imp-tabs {
+        display: flex;
+        gap: 4px;
+        background: var(--bg3);
+        padding: 4px;
+        border-radius: 10px;
+        width: fit-content;
+        max-width: 100%;
+        overflow-x: auto;
+        margin-bottom: 1.25rem;
+    }
+
+    .imp-tab {
+        border: none;
+        background: none;
+        padding: 7px 14px;
+        border-radius: 7px;
+        font-family: var(--font);
+        font-size: 13px;
+        color: var(--text2);
+        cursor: pointer;
+        white-space: nowrap;
+    }
+
+    .imp-tab.on {
+        background: var(--bg2);
+        color: var(--text);
+        font-weight: 600;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+    }
+
+    .imp-cot {
+        display: flex;
+        flex-direction: column;
+        background: var(--bg2);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 5px 12px;
+        cursor: pointer;
+        line-height: 1.3;
+    }
+
+    .imp-cot span {
+        font-size: 13px;
+    }
+
+    .imp-cot small {
+        font-size: 10px;
+        color: var(--text3);
+    }
+
+    .imp-barra {
+        height: 8px;
+        background: var(--bg4);
+        border-radius: 99px;
+        overflow: hidden;
+        margin: -0.5rem 0 1.25rem;
+    }
+
+    .imp-barra div {
+        height: 100%;
+        background: var(--green);
+        border-radius: 99px;
+    }
+
+    .imp-barra.fina {
+        height: 5px;
+        margin: 10px 0 6px;
+    }
+
+    .imp-etapas {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 6px;
+    }
+
+    .imp-etapa {
+        text-align: center;
+        padding: 10px 4px;
+        border-radius: var(--radius-sm);
+        background: var(--bg3);
+        color: var(--text3);
+        cursor: pointer;
+    }
+
+    .imp-etapa b {
+        display: block;
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    .imp-etapa span {
+        font-size: 11px;
+    }
+
+    .imp-etapa.on {
+        background: var(--blue-bg);
+        color: var(--accent);
+    }
+
+    .imp-grid2 {
+        display: grid;
+        grid-template-columns: 1fr 1.4fr;
+        gap: 1.25rem;
+        align-items: start;
+    }
+
+    .imp-tradings {
+        display: grid;
+        gap: 12px;
+    }
+
+    .imp-trading {
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 10px 12px;
+    }
+
+    .imp-trading-nome {
+        font-weight: 700;
+        letter-spacing: .5px;
+        margin-bottom: 6px;
+    }
+
+    .imp-linha {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 13px;
+        padding: 3px 0;
+        color: var(--text2);
+    }
+
+    .imp-linha b {
+        color: var(--text);
+        white-space: nowrap;
+    }
+
+    .imp-linha.destaque {
+        font-weight: 600;
+    }
+
+    .imp-pill {
+        display: inline-block;
+        font-size: 11px;
+        font-weight: 600;
+        padding: 3px 9px;
+        border-radius: 99px;
+        background: var(--bg3);
+        color: var(--text2);
+        white-space: nowrap;
+    }
+
+    .imp-pill.e-0 {
+        background: var(--bg4);
+    }
+
+    .imp-pill.e-1 {
+        background: var(--yellow-bg);
+        color: var(--yellow);
+    }
+
+    .imp-pill.e-2, .imp-pill.e-3 {
+        background: rgba(37, 99, 235, .1);
+        color: #2563eb;
+    }
+
+    .imp-pill.e-4, .imp-pill.e-5 {
+        background: rgba(147, 51, 234, .1);
+        color: #9333ea;
+    }
+
+    .imp-pill.e-6 {
+        background: var(--blue-bg);
+        color: var(--accent);
+    }
+
+    .imp-pill.e-7 {
+        background: var(--green-bg);
+        color: var(--green);
+    }
+
+    .imp-pill.e-8 {
+        background: var(--red-bg);
+        color: var(--red);
+    }
+
+    .imp-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 12px;
+    }
+
+    .imp-card {
+        background: var(--bg2);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 14px 16px;
+        cursor: pointer;
+        transition: border-color .15s;
+    }
+
+    .imp-card:hover {
+        border-color: var(--accent);
+    }
+
+    .imp-card-tit {
+        font-weight: 700;
+        font-size: 15px;
+    }
+
+    .imp-card-sub {
+        font-size: 12px;
+        color: var(--text3);
+        margin-top: 2px;
+    }
+
+    .imp-card-nums {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-top: 12px;
+    }
+
+    .imp-card-nums small, .imp-mini small {
+        display: block;
+        font-size: 11px;
+        color: var(--text3);
+    }
+
+    .imp-card-nums b {
+        font-size: 13px;
+    }
+
+    .imp-mini {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 8px;
+    }
+
+    .imp-mini > div {
+        background: var(--bg3);
+        border-radius: var(--radius-sm);
+        padding: 9px 12px;
+    }
+
+    .imp-mini b {
+        display: block;
+        font-size: 16px;
+        margin: 2px 0;
+    }
+
+    .imp-mini-btn {
+        border: 1px solid var(--border2);
+        background: var(--bg2);
+        border-radius: 6px;
+        padding: 4px 9px;
+        font-size: 12px;
+        font-family: var(--font);
+        color: var(--text2);
+        cursor: pointer;
+    }
+
+    .imp-mini-btn:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+    }
+
+    .imp-aloc {
+        display: flex;
+        gap: 6px;
+        margin-bottom: 6px;
+        align-items: center;
+    }
+
+    .imp-aloc select, .imp-aloc input {
+        flex: 1;
+        min-width: 0;
+        background: var(--bg3);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 8px 10px;
+        font-family: var(--font);
+        font-size: 13px;
+        color: var(--text);
+    }
+
+    .imp-aloc .impr-al-usd {
+        max-width: 130px;
+        text-align: right;
+    }
+
+    .imp-vet {
+        font-size: 13px;
+        background: var(--bg3);
+        border-radius: var(--radius-sm);
+        padding: 8px 12px;
+        margin-bottom: 12px;
+    }
+
+    .imp-doc {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 0;
+        border-bottom: 1px solid var(--border);
+        font-size: 13px;
+        flex-wrap: wrap;
+    }
+
+    .imp-doc:last-child {
+        border-bottom: none;
+    }
+
+    .imp-campos {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 12px;
+    }
+
+    .imp-campo small {
+        display: block;
+        font-size: 11px;
+        color: var(--text3);
+    }
+
+    .imp-campo span {
+        font-size: 14px;
+    }
+
+    .imp-check-lista {
+        max-height: 300px;
+        overflow: auto;
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 4px 10px;
+    }
+
+    .imp-check-lista .av-radio {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+    }
+
+    .imp-pl-mapa {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .imp-pl-mapa select {
+        width: 100%;
+    }
+
+    #page-importacoes .data-table, #imp-det .data-table, #imp-modal .data-table {
+        display: table;
+    }
+
+    #page-importacoes .data-table td, #imp-det .data-table td {
+        font-size: 13px;
+    }
+
+    @media (max-width: 900px) {
+        #page-importacoes .data-table td, #page-importacoes .data-table th, #imp-det .data-table td, #imp-det .data-table th {
+            padding: 8px 10px;
+            white-space: nowrap;
+        }
+
+        .imp-grid2 {
+            grid-template-columns: 1fr;
+        }
+
+        .imp-etapas {
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        .imp-pl-mapa {
+            grid-template-columns: 1fr 1fr;
+        }
     }
     </style>
 </head>
@@ -2318,7 +2700,9 @@
 
 
 
-                                                                                                      1. 
+
+                                                                                                                      1. 
+                                                                                                                
                                                                                                 
                                                                                 
                                                                 
@@ -2330,7 +2714,9 @@
 
 
 
-                                                                                                 → criar integração → copiar token
+
+                                                                                                                 → criar integração → copiar token
+                                                                                                                
                                                                                                 
                                                                                 
                                                                 
@@ -2343,7 +2729,9 @@
 
 
 
-                                                                                                      2. 
+
+                                                                                                                      2. 
+                                                                                                                
                                                                                                 
                                                                                 
                                                                 
@@ -2355,7 +2743,9 @@
 
 
 
-                                                                                                 → API Keys → criar chave
+
+                                                                                                                 → API Keys → criar chave
+                                                                                                                
                                                                                                 
                                                                                 
                                                                 
@@ -2368,8 +2758,10 @@
 
 
 
-                                                                                                      3. Cole os IDs dos databases criados no seu Notion
-                                                                                                    
+
+                                                                                                                      3. Cole os IDs dos databases criados no seu Notion
+                                                                                                                    
+                                                                                                            
                                                                                             
                                                                             
                                                             
@@ -2404,8 +2796,10 @@
 
 
 
-                                                                                                      Salvar e entrar
-                                                                                                    
+
+                                                                                                                      Salvar e entrar
+                                                                                                                    
+                                                                                                            
                                                                                             
                                                                             
                                                             
@@ -2438,7 +2832,7 @@
                 <div class="sidebar-logo" style="flex-direction:column;align-items:flex-start;gap:2px;padding:0 8px;margin-bottom:2rem">
                     <div style="font-size:19px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);line-height:1">Grupo MC</div>
                     <div style="font-size:11px;font-weight:400;color:var(--text3);letter-spacing:0.3px">Financeiro</div>
-                    <div style="font-size:10px;color:var(--text3);opacity:.7">versão 08/12 · filtro mês + semana seg-dom</div>
+                    <div style="font-size:10px;color:var(--text3);opacity:.7">versão 08/12 · importações</div>
                 </div>
 
                 <div class="nav-section-title">Menu</div>
@@ -2548,6 +2942,16 @@
                     <span>Tarefas</span>
                 </button>
 
+                <button class="nav-item" onclick="navTo('importacoes', this)">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M2 20h20"/>
+                        <path d="M4 20l-1-6h18l-1 6"/>
+                        <rect x="6" y="8" width="5" height="6"/>
+                        <rect x="12" y="5" width="5" height="9"/>
+                    </svg>
+                    <span>Importações</span>
+                </button>
+
                 <div class="sidebar-bottom">
                     <button class="nav-item" onclick="resetConfig()" style="margin-bottom:8px">
                         <svg viewBox="0 0 24 24">
@@ -2593,8 +2997,10 @@
 
 
 
-                                                                                                                                                                                                                                        Ver no Notion
-                                                                                                                                                                                                                                      
+
+                                                                                                                                                                                                                                                                            Ver no Notion
+                                                                                                                                                                                                                                                                          
+                                                                                                                                                                                                                                                        
                                                                                                                                                                                                                     
                                                                                                                                                                                 
                                                                                                                                             
@@ -2613,8 +3019,10 @@
 
 
 
-                                                                                                                                                                                                                                        Atualizar
-                                                                                                                                                                                                                                      
+
+                                                                                                                                                                                                                                                                            Atualizar
+                                                                                                                                                                                                                                                                          
+                                                                                                                                                                                                                                                        
                                                                                                                                                                                                                     
                                                                                                                                                                                 
                                                                                                                                             
@@ -2824,8 +3232,10 @@
 
 
 
-                                                                                                                                                                                                                                        Salvar no Notion
-                                                                                                                                                                                                                                      
+
+                                                                                                                                                                                                                                                                            Salvar no Notion
+                                                                                                                                                                                                                                                                          
+                                                                                                                                                                                                                                                        
                                                                                                                                                                                                                     
                                                                                                                                                                                 
                                                                                                                                             
@@ -2841,8 +3251,8 @@
                                 </div>
                                 <div class="wpp-msg" id="wpp-text"></div>
                                 <button class="btn-wpp" onclick="abrirWhatsapp()">
-                                                                                                                                                                                                                Abrir no WhatsApp
-                                                                                                                                                                                                              </button>
+                                                                                                                                                                                                                                                Abrir no WhatsApp
+                                                                                                                                                                                                                                              </button>
                             </div>
                         </div>
                     </div>
@@ -2868,8 +3278,10 @@
 
 
 
-                                                                                                                                                                                                              Nova empresa
-                                                                                                                                                                                                            
+
+                                                                                                                                                                                                                                              Nova empresa
+                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                            
                                                                                                                                                                                             
                                                                                                                                                             
                                                                                                                             
@@ -2946,7 +3358,9 @@
 
 
 
-                                                                                                                                                                                                                        Nova entrada
+
+                                                                                                                                                                                                                                                            Nova entrada
+                                                                                                                                                                                                                                                        
                                                                                                                                                                                                                     
                                                                                                                                                                                 
                                                                                                                                             
@@ -2965,7 +3379,9 @@
 
 
 
-                                                                                                                                                                                                                        Transferência
+
+                                                                                                                                                                                                                                                            Transferência
+                                                                                                                                                                                                                                                        
                                                                                                                                                                                                                     
                                                                                                                                                                                 
                                                                                                                                             
@@ -2973,8 +3389,8 @@
                                                                     
                                 </button>
                                 <button class="btn-outline" onclick="abrirModalMovimentacao('inicial')">
-                                                                                                                                                                                                    💰 Saldo inicial
-                                                                                                                                                                                                </button>
+                                                                                                                                                                                                                                    💰 Saldo inicial
+                                                                                                                                                                                                                                </button>
                             </div>
                         </div>
                     </div>
@@ -3426,7 +3842,9 @@
                                 <span class="card-title">
 
 
-                                                                                                            Lista de devoluções 
+
+                                                                                                                                                Lista de devoluções 
+                                                                                                                                                
                                                                                                             
                                                                         
                                     <span id="dev-lista-qtd" style="font-size:12px;color:var(--text3);font-weight:400"></span>
@@ -3457,7 +3875,9 @@
                                     <label class="dev-data-lbl">
 
 
-                                                                                                                        de 
+
+                                                                                                                                                                de 
+                                                                                                                                                                
                                                                                                                         
                                                                                 
                                         <input type="date" id="dev-data-de" onchange="devRender()" class="res-select">
@@ -3465,7 +3885,9 @@
                                     <label class="dev-data-lbl">
 
 
-                                                                                                                        até 
+
+                                                                                                                                                                até 
+                                                                                                                                                                
                                                                                                                         
                                                                                 
                                         <input type="date" id="dev-data-ate" onchange="devRender()" class="res-select">
@@ -3511,6 +3933,30 @@
                     <div class="tar-kanban" id="tar-kanban"></div>
                 </div>
 
+                <!-- IMPORTAÇÕES -->
+                <div class="page" id="page-importacoes">
+                    <div class="page-header">
+                        <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:1rem">
+                            <div>
+                                <h1>Importações</h1>
+                                <p id="imp-subtitle">Contêineres, remessas à trading e custos de nacionalização</p>
+                            </div>
+                            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+                                <div class="imp-cot" id="imp-cot" onclick="impEditarCotacao()" title="Alterar cotação usada na projeção"></div>
+                                <button class="btn-outline" style="padding:8px 12px;font-size:13px" onclick="impIniciar(true)">↻ Atualizar</button>
+                                <button class="btn-outline" style="padding:8px 12px;font-size:13px" onclick="impFormRemessa()">+ Remessa</button>
+                                <button class="btn-save" style="width:auto;padding:9px 16px;margin:0" onclick="impFormProc()">+ Processo</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="imp-tabs" id="imp-tabs">
+                        <button class="imp-tab on" data-aba="painel" onclick="impAba('painel')">Painel</button>
+                        <button class="imp-tab" data-aba="processos" onclick="impAba('processos')">Processos</button>
+                        <button class="imp-tab" data-aba="remessas" onclick="impAba('remessas')">Remessas</button>
+                    </div>
+                    <div id="imp-conteudo"></div>
+                </div>
+
             </main>
         </div>
     </div>
@@ -3543,7 +3989,9 @@
                     <input type="radio" name="av-dest" id="av-dest-repor" onchange="devAvariaCalc()">
 
 
-                                                             Repor as peças quebradas e voltar ao estoque de venda
+
+                                                                                 Repor as peças quebradas e voltar ao estoque de venda
+                                                                            
                                                         
                                     
                 </label>
@@ -3551,7 +3999,9 @@
                     <input type="radio" name="av-dest" id="av-dest-perda" onchange="devAvariaCalc()">
 
 
-                                                             Perda total (não volta para venda)
+
+                                                                                 Perda total (não volta para venda)
+                                                                            
                                                         
                                     
                 </label>
@@ -3612,6 +4062,23 @@
             <div id="prod-det-corpo"></div>
         </div>
     </div>
+
+    <!-- IMPORTAÇÕES: detalhe do processo -->
+    <div class="modal-overlay" id="imp-det">
+        <div class="modal" style="max-width:980px;width:96%;max-height:90vh;overflow:auto" id="imp-det-corpo"></div>
+    </div>
+    <!-- IMPORTAÇÕES: formulários -->
+    <div class="modal-overlay" id="imp-modal" style="z-index:1100">
+        <div class="modal" id="imp-modal-box" style="max-width:520px;width:95%;max-height:90vh;overflow:auto">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.75rem">
+                <h3 id="imp-modal-titulo"></h3>
+                <button onclick="impFecharModal()" style="background:none;border:none;color:var(--text2);cursor:pointer;font-size:20px;padding:4px">×</button>
+            </div>
+            <div id="imp-modal-corpo"></div>
+        </div>
+    </div>
+    <datalist id="imp-lista-bancos"></datalist>
+    <datalist id="imp-lista-empresas"></datalist>
 
     <datalist id="lista-contas"></datalist>
 
@@ -3816,7 +4283,7 @@
         const role = sessionStorage.getItem('gmc-role');
         if (role === 'funcionario') {
             // Esconder abas restritas
-            const abasRestritas = ['comparar', 'empresas', 'fechamento', 'saldo', 'resultado', 'produtividade', 'tarefas'];
+            const abasRestritas = ['comparar', 'empresas', 'fechamento', 'saldo', 'resultado', 'produtividade', 'tarefas', 'importacoes'];
             abasRestritas.forEach(aba => {
                 const btn = document.querySelector(`[onclick="navTo('${aba}', this)"]`);
                 if (btn)
@@ -3882,6 +4349,8 @@
             iniciarProdutividade();
         if (page === 'tarefas')
             iniciarTarefas();
+        if (page === 'importacoes')
+            impIniciar();
     }
 
     // ─── NOTION API ───────────────────────────────────────────
@@ -4225,6 +4694,11 @@
 
 
 
+
+
+
+
+
             ;
             return;
         }
@@ -4255,11 +4729,13 @@
 
 
 
+
             c.descricao || '—'}</div>
         <div class="td-empresa">${c.empresa}</div>
         ${linhaHtml}
       </td>
       <td>${
+
 
 
 
@@ -4275,6 +4751,7 @@
 
 
 
+
             fmtBRL(c.valor)}
         ${c.jurosMulta > 0 ? `<div style="font-size:10px;color:var(--red);font-weight:400">inclui ${fmtBRL(c.jurosMulta)} juros/multa</div>` : ''}
       </td>
@@ -4284,10 +4761,12 @@
 
 
 
+
             fmtData(c.vencimento)}</td>
       <td style="color:var(--green);font-size:12px">${c.dataPagamento ? fmtData(c.dataPagamento) : '—'}</td>
       <td style="display:flex;gap:6px;align-items:center">
         <button class="btn-pago" onclick="marcarPago('${
+
 
 
 
@@ -4315,9 +4794,14 @@
 
 
 
+
+
+
             c.status === 'Pago' ? `<button class="btn-pago" onclick="desfazerPago('${c.id}', this)" style="color:var(--red);border-color:var(--red)">↩ Desfazer</button>` : ''}
       </td>
     </tr>`
+
+
 
 
 
@@ -4411,6 +4895,19 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
         rows}</tbody>
     </table>
     <div class="mobile-cards">
@@ -4424,8 +4921,11 @@
 
 
 
+
+
         sorted.map(c => {const v = new Date(c.vencimento + 'T00:00:00');const isAtrasado = v < hoje;const isHoje = v.toDateString() === hoje.toDateString();const isSemana = v > hoje && v <= semana;const statusBadge = isAtrasado ? '<span class="badge badge-red"><span class="badge-dot"></span>Atrasado</span>' : isHoje ? '<span class="badge badge-yellow"><span class="badge-dot"></span>Hoje</span>' : isSemana ? '<span class="badge badge-yellow"><span class="badge-dot"></span>Esta semana</span>' : '<span class="badge badge-gray">Futuro</span>';const linha = c.cedente && c.cedente.length > 10 ? c.cedente : '';return '<div class="mobile-card">' + '<div class="mobile-card-header">' + '<div><div class="mobile-card-title">' + (c.descricao || '—') + '</div>' + '<div class="mobile-card-empresa">' + c.empresa + (c.categoria ? ' · ' + c.categoria : '') + '</div></div>' + statusBadge + '</div>' + '<div class="mobile-card-row">' + '<span class="mobile-card-valor">' + fmtBRL(c.valor) + '</span>' + '<span class="mobile-card-data">📅 ' + fmtData(c.vencimento) + '</span>' + '</div>' + (linha ? '<div class="mobile-card-linha">' + linha + ' <button onclick="navigator.clipboard.writeText(\'' + linha.replace(/'/g, '') + '\').then(()=>{this.textContent=\'✓\';setTimeout(()=>this.textContent=\'copiar\',2000)})" style="background:var(--bg3);border:0.5px solid var(--border);border-radius:4px;font-size:10px;color:var(--text2);cursor:pointer;padding:1px 6px;font-family:var(--font)">copiar</button></div>' : '') + '<div class="mobile-card-actions">' + '<button class="btn-pago" onclick="marcarPago(\'' + c.id + '\', this)">' + '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>' + ' Marcar como Pago</button>' + '</div></div>';}).join('')}
     </div>`
+
 
 
 
@@ -4574,6 +5074,10 @@
 
 
 
+
+
+
+
             ;
             return;
         }
@@ -4605,10 +5109,13 @@
 
 
 
+
+
             emp.nome}</div>
           <div class="empresa-seg">${emp.segmento}</div>
         </div>
         <span class="badge ${
+
 
 
 
@@ -4619,6 +5126,9 @@
       <div class="empresa-metrics">
         <div class="emp-metric">
           <div class="emp-metric-val">${
+
+
+
 
 
 
@@ -4658,11 +5168,17 @@
 
 
 
+
+
+
             fmtBRL(totalPago)}</div>
           <div class="emp-metric-label">Pagos</div>
         </div>
         <div class="emp-metric">
           <div class="emp-metric-val ${
+
+
+
 
 
 
@@ -4686,6 +5202,11 @@
       </div>
       <div style="margin-top:10px;font-size:11px;color:var(--text3);text-align:right">Ver boletos →</div>
     </div>`
+
+
+
+
+
 
 
 
@@ -4758,11 +5279,13 @@
 
 
 
+
             : '';
 
             return `<tr>
       <td>
         <div style="font-weight:500;font-size:13px">${
+
 
 
 
@@ -4778,11 +5301,13 @@
 
 
 
+
             statusBadge}</td>
       <td style="font-size:12px;color:var(--text2)">${fmtData(c.vencimento)}</td>
       <td style="font-weight:600">${fmtBRL(c.valor)}</td>
       <td>
         <button class="btn-pago" onclick="event.stopPropagation();marcarPagoModal('${
+
 
 
 
@@ -4794,6 +5319,11 @@
         </button>
       </td>
     </tr>`
+
+
+
+
+
 
 
 
@@ -4852,8 +5382,12 @@
 
 
 
+
+
+
         rows}</tbody>
       </table>`
+
 
 
 
@@ -4986,6 +5520,8 @@
 
 
 
+
+
         nome}</span>
           <span class="bar-val">${fmtBRL(val)}</span>
         </div>
@@ -5002,9 +5538,13 @@
 
 
 
+
+
         Math.round(val / maxEmp * 100)}%"></div>
         </div>
       </div>`
+
+
 
 
 
@@ -5048,6 +5588,8 @@
 
 
 
+
+
         cat}</span>
           <span class="bar-val">${fmtBRL(val)}</span>
         </div>
@@ -5064,9 +5606,13 @@
 
 
 
+
+
         Math.round(val / maxCat * 100)}%"></div>
         </div>
       </div>`
+
+
 
 
 
@@ -5127,10 +5673,12 @@
 
 
 
+
         atrasados.length})</div>
       ${atrasados.slice(0, 5).map(c => `
         <div class="alerta-item">
           <span class="alerta-item-name">${
+
 
 
 
@@ -5153,10 +5701,13 @@
 
 
 
+
+
         venHoje.length})</div>
       ${venHoje.map(c => `
         <div class="alerta-item">
           <span class="alerta-item-name">${
+
 
 
 
@@ -5179,9 +5730,12 @@
 
 
 
+
+
         venSemana.length})</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:0">
       ${
+
 
 
 
@@ -5195,11 +5749,14 @@
 
 
 
+
         c.descricao} <span style="color:var(--text3)">· ${fmtData(c.vencimento)}</span></span>
           <span class="alerta-item-val">${fmtBRL(c.valor)}</span>
         </div>`).join('') || '<div style="font-size:12px;color:var(--text3);padding:8px 0">Nenhum esta semana</div>'}
       </div>
     </div>`
+
+
 
 
 
@@ -5724,6 +6281,8 @@
 
 
 
+
+
         cat}</span>
           <span class="bar-val">${fmtBRL(val)}</span>
         </div>
@@ -5733,8 +6292,10 @@
 
 
 
+
         Math.round(val / maxCat * 100)}%"></div></div>
       </div>`
+
 
 
 
@@ -5768,6 +6329,8 @@
 
 
 
+
+
         emp}</span>
           <span class="bar-val">${fmtBRL(val)}</span>
         </div>
@@ -5777,8 +6340,10 @@
 
 
 
+
         Math.round(val / maxEmp * 100)}%"></div></div>
       </div>`
+
 
 
 
@@ -5813,6 +6378,9 @@
 
 
 
+
+
+
         sorted.map(c => `<tr>
           <td style="font-weight:500;font-size:13px">${c.descricao || '—'}</td>
           <td style="font-size:12px;color:var(--text2)">${c.empresa}</td>
@@ -5820,6 +6388,7 @@
           <td>${c.tipo ? `<span class="badge badge-blue">${c.tipo}</span>` : '—'}</td>
           <td style="font-weight:600">
             ${
+
 
 
 
@@ -5834,10 +6403,12 @@
 
 
 
+
         fmtData(c.vencimento)}</td>
           <td style="font-size:12px;color:var(--green);font-weight:500">${c.dataPagamento ? fmtData(c.dataPagamento) : '—'}</td>
           <td>
             <button class="btn-pago" onclick="desfazerPagoFechamento('${
+
 
 
 
@@ -5865,8 +6436,12 @@
 
 
 
+
+
+
         ).join('')}</tbody>
       </table>`
+
 
 
 
@@ -6068,6 +6643,7 @@
 
 
 
+
                 ;
             }).join('');
         }
@@ -6139,6 +6715,9 @@
 
 
 
+
+
+
         historico.map(h => `<tr>
                     <td style="font-size:12px;color:var(--text2)">${fmtData(h.data)}</td>
                     <td style="font-weight:500;font-size:13px">${h.descricao || '—'}</td>
@@ -6152,9 +6731,11 @@
 
 
 
+
         h.origem === 'mov' ? `<button class="btn-pago" style="color:var(--red);border-color:var(--red)" onclick="excluirMovimentacao('${h.id}',this)">✕</button>` : ''}</td>
                 </tr>`).join('')}</tbody>
               </table>`
+
 
 
 
@@ -7083,6 +7664,7 @@
                 <span class="cas-valor" style="left:calc(${a + w}% + 6px)">${fmtBRL(b.v)} <small style="color:var(--text3)">${pct(b.v, t.vendas)}</small></span>
             </div></div>`
 
+
             ;
         }).join('');
 
@@ -7110,11 +7692,13 @@
             </tr>`
 
 
+
             ;
         }).join('');
         document.getElementById('res-lojas').innerHTML = `<table class="data-table res-table"><thead><tr>
             <th>Loja</th><th>Pedidos</th><th>Vendas</th><th>Recebido</th><th>Custo produto</th><th>Lucro bruto</th><th>ADS + ajustes</th><th>Margem contrib.</th><th>Reembolsos</th><th>Rateio desp.</th><th>Lucro líquido</th>
             </tr></thead><tbody>${
+
 
 
         linhasLoja}</tbody></table>`;
@@ -7872,10 +8456,12 @@
                 <div class="bar-top"><span class="bar-name">${
 
 
+
         nome}</span><span class="bar-val">${fmt(v)}${total ? ` <small style="color:var(--text3);font-weight:400">${pct(v, total)}</small>` : ''}</span></div>
                 <div class="bar-track"><div class="bar-fill" style="width:${Math.round(v / max * 100)}%"></div></div>
                 ${extra ? `<div style="font-size:11px;color:var(--text3);margin-top:3px">${extra}</div>` : ''}
             </div>`
+
 
 
         ).join('') : '<div class="empty-text" style="color:var(--text3)">Sem dados</div>';
@@ -8061,6 +8647,7 @@
             </div>`
 
 
+
             ;
         }).join('');
 
@@ -8104,8 +8691,11 @@
 
 
 
+
+
         linhas}</tbody></table></div>
             <div style="font-size:11px;color:var(--text3);margin-top:8px">Conta só as devoluções em que o produto volta. As de "só reembolso" ficam com o cliente e já entram como perda. Clique em um quadro para ver a lista.</div>`
+
 
 
         ;
@@ -8705,6 +9295,7 @@
             <button class="btn-save" id="prod-btn-salvar" style="width:auto;padding:11px 28px;margin:0" onclick="prodSalvar()">Salvar relatório do dia</button></div>`
 
 
+
         ;
         html += '</div><div class="card" style="margin-top:1.5rem"><div class="card-header"><span class="card-title">Meus últimos dias</span></div><div class="card-body res-scroll" id="prod-hist"></div></div>';
         document.getElementById('prod-conteudo').innerHTML = html;
@@ -9035,9 +9626,11 @@
                 ${
 
 
+
         [['hoje', 'Hoje'], ['ontem', 'Ontem'], ['7d', 'Últimos 7 dias'], ['mes', 'Este mês'], ['mesant', 'Mês passado'], ['custom', 'Personalizado']].map(([v, l]) => `<option value="${v}" ${PROD.periodo === v ? 'selected' : ''}>${l}</option>`).join('')}
             </select>
             ${
+
 
 
         PROD.periodo === 'custom' ? `<input type="date" id="prod-de" class="res-select" value="${ini}" onchange="prodPainelAdmin()"><input type="date" id="prod-ate" class="res-select" value="${fim}" onchange="prodPainelAdmin()">` : ''}`;
@@ -9077,10 +9670,12 @@
                     ${
 
 
+
             metricas.map(m => {const ref = PROD_REF[m];const media = tot[m] / nd;const sub = ref ? `média ${media.toLocaleString('pt-BR', {maximumFractionDigits: 1})} ${ref.rotulo} · ${pct(tot[m], ref.max * nd)}` : `média ${media.toLocaleString('pt-BR', {maximumFractionDigits: 1})}/dia`;return `<div class="prod-met"><span>${m}</span><span><b>${tot[m].toLocaleString('pt-BR')}</b><small>${sub}</small></span></div>`;}).join('')}
                     ${nome === 'Marcio' ? (() => {const av = {};regs.forEach(r => {if (r.avaliacao)av[r.avaliacao] = (av[r.avaliacao] || 0) + 1;});return `<div class="prod-met"><span>Avaliação da equipe</span><span style="text-align:right">${AVALIACOES.filter(a => av[a]).map(a => `<span class="prod-av prod-av-${AVALIACOES.indexOf(a)}">${a.replace(' do esperado', '')}: ${av[a]}</span>`).join(' ') || '<small>—</small>'}</span></div>`;})() : ''}
                     ${faltando.length ? `<div style="font-size:11px;color:var(--red);margin-top:8px">Sem relatório: ${faltando.slice(-8).map(fmtData).join(', ')}${faltando.length > 8 ? '…' : ''}</div>` : ''}
                 </div></div>`
+
 
 
             ;
@@ -9214,10 +9809,12 @@
                         <div class="tar-tit">${
 
 
+
                 prodEscapar(t.titulo)}</div><span class="tar-prio tar-prio-${t.prio === 'Alta' ? 'a' : t.prio === 'Baixa' ? 'b' : 'm'}">${t.prio}</span></div>
                     ${t.desc ? `<div class="tar-desc">${prodEscapar(t.desc)}</div>` : ''}
                     <div class="tar-meta">
                         <span>👤 ${
+
 
 
                 prodEscapar(t.resp || '—')}</span>
@@ -9232,11 +9829,14 @@
 
 
 
+
+
                 i > 0 ? `<button onclick="tarMover('${t.id}',-1)">← ${TAR_STATUS[i - 1]}</button>` : '<span></span>'}
                         ${ehAdmin() ? `<button onclick="tarAbrirModal('${t.id}')">editar</button>` : ''}
                         ${i < 2 ? `<button class="tar-next" onclick="tarMover('${t.id}',1)">${TAR_STATUS[i + 1]} →</button>` : ''}
                     </div>
                 </div>`
+
 
 
                 ;}).join('') || '<div class="tar-vazio">nada aqui</div>'}</div>`;
@@ -9428,6 +10028,1943 @@
     document.getElementById('modal-empresa').addEventListener('click', function(e) {
         if (e.target === this)
             fecharModal();
+    });
+    </script>
+
+    <script>
+    // ═══════════════════════════════════════════════════════════
+    // IMPORTAÇÕES — processos, remessas à trading, custos Brasil,
+    // custeio por SKU e documentos. Dados nos bancos "Importações — …"
+    // do Notion (página Controle Financeiro — Grupo MC).
+    // ═══════════════════════════════════════════════════════════
+    const IMP_DB = {
+        proc: '43074c880981817cb05aeecdce659115',
+        rem: '43074c880981813385e0d142cf3422ab',
+        aloc: '43074c8809818158b7d0e1548f611f60',
+        cust: '43074c88098181bca40ae884d7983fc2',
+        itens: '43074c880981814e8fd2d23e519aa8d8',
+        docs: '43074c8809818129927ce53c98fd9457'
+    };
+    const IMP_ETAPAS = ['Pedido', 'Produção', 'Embarcado', 'No mar', 'Chegou', 'Desembaraço', 'No galpão', 'Custeado', 'Cancelado'];
+    const IMP_FECHADAS = ['Custeado', 'Cancelado'];
+    const IMP_IMPORTADORES = ['RT444', 'Mundo das Compras', 'RM Importação'];
+    const IMP_TRADINGS = ['SKIWAY', 'CHIBRA'];
+    const IMP_CATS = ['II', 'IPI', 'PIS', 'COFINS', 'ICMS', 'Siscomex', 'AFRMM', 'Liberação BL / Frete Internacional', 'Armazenagem', 'Frete Rodoviário', 'Despachante', 'Inmetro / LI', 'Demurrage', 'Outros'];
+    const IMP_CATS_IMPOSTO = ['II', 'IPI', 'PIS', 'COFINS', 'ICMS', 'Siscomex', 'AFRMM'];
+    const IMP_CATS_LOG = ['Liberação BL / Frete Internacional', 'Armazenagem', 'Frete Rodoviário', 'Demurrage'];
+    const IMP_DOC_TIPOS = ['PI', 'Invoice', 'Packing List', 'BL', 'Numerário', 'DI / DUIMP', 'Prestação de Contas', 'Comprovante', 'Contrato de Câmbio', 'Outro'];
+    const IMP_MAX_ARQ = 3.2 * 1024 * 1024;
+
+    const IMP = {
+        proc: [],
+        rem: [],
+        aloc: [],
+        cust: [],
+        itens: [],
+        docs: [],
+        cot: 0,
+        cotFonte: '',
+        cotHora: '',
+        aba: 'painel',
+        aberto: null,
+        sub: 'trading',
+        carregado: false,
+        filtroImp: 'todos',
+        filtroEtapa: 'abertos',
+        rateio: 'fob',
+        form: null
+    };
+
+    // ─── helpers ──────────────────────────────────────────────
+    const impEsc = s => String(s ?? '').replace(/[&<>"']/g, c => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+    }[c]));
+    const impSoma = arr => arr.reduce((a, b) => a + (Number(b) || 0), 0);
+    const impUSD = v => 'US$ ' + Number(v || 0).toLocaleString('pt-BR', {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+    });
+    const impBRL = v => fmtBRL(Number(v || 0));
+    const impCotFmt = v => v ? 'R$ ' + Number(v).toLocaleString('pt-BR', {
+        minimumFractionDigits: 4,
+        maximumFractionDigits: 4
+    }) : '—';
+    const impHoje = () => {
+        const d = new Date();
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    };
+    const impVal = id => {
+        const el = document.getElementById(id);
+        return el ? el.value.trim() : '';
+    };
+    const impNumIn = id => {
+        const v = impVal(id);
+        return v === '' ? null : impNumBR(v);
+    };
+    function impNumBR(v) {
+        if (typeof v === 'number')
+            return v;
+        let s = String(v ?? '').replace(/[^\d,.\-]/g, '');
+        if (!s)
+            return null;
+        if (/^-?\d{1,3}(\.\d{3})+$/.test(s))
+            return parseFloat(s.replace(/\./g, ''));
+        if (/^-?\d{1,3}(,\d{3})+$/.test(s))
+            return parseFloat(s.replace(/,/g, ''));
+        if (s.includes(',') && s.includes('.')) {
+            s = s.lastIndexOf(',') > s.lastIndexOf('.') ? s.replace(/\./g, '').replace(',', '.') : s.replace(/,/g, '');
+        } else if (s.includes(',')) {
+            s = s.replace(',', '.');
+        }
+        const n = parseFloat(s);
+        return isNaN(n) ? null : n;
+    }
+
+    // leitura de propriedades do Notion
+    const impTx = (p, k) => (p[k]?.title||p[k]?.rich_text || []).map(x => x.plain_text).join('');
+    const impN = (p, k) => (typeofp[k]?.number === 'number' ? p[k].number : null);
+    const impS = (p, k) => p[k]?.select?.name || '';
+    const impD = (p, k) => p[k]?.date?.start || '';
+    const impR = (p, k) => p[k]?.relation?.[0]?.id || '';
+    const impF = (p, k) => (p[k]?.files || []).map(f => ({
+        nome: f.name,
+        url: f.file?.url||f.external?.url || ''
+    }));
+
+    // escrita de propriedades do Notion
+    const IMPP = {
+        title: v => ({
+            title: [{
+                text: {
+                    content: String(v || '').slice(0, 1900)
+                }
+            }]
+        }),
+        text: v => ({
+            rich_text: v ? [{
+                text: {
+                    content: String(v).slice(0, 1900)
+                }
+            }] : []
+        }),
+        num: v => ({
+            number: (v === null || v === undefined || v === '' || isNaN(v)) ? null : Number(v)
+        }),
+        sel: v => ({
+            select: v ? {
+                name: v
+            } : null
+        }),
+        date: v => ({
+            date: v ? {
+                start: v
+            } : null
+        }),
+        rel: v => ({
+            relation: v ? [{
+                id: v
+            }] : []
+        }),
+        url: v => ({
+            url: v || null
+        }),
+        file: (id, nome) => ({
+            files: id ? [{
+                type: 'file_upload',
+                file_upload: {
+                    id
+                },
+                name: nome
+            }] : []
+        })
+    };
+
+    // ─── parsers ──────────────────────────────────────────────
+    function impParseProc(pg) {
+        const p = pg.properties;
+        return {
+            id: pg.id,
+            url: pg.url,
+            nome: impTx(p, 'Processo'),
+            importador: impS(p, 'Importador'),
+            trading: impS(p, 'Trading'),
+            etapa: impS(p, 'Etapa') || 'Pedido',
+            pi: impTx(p, 'PI'),
+            fornecedor: impTx(p, 'Fornecedor'),
+            usd: impN(p, 'Valor USD'),
+            incoterm: impS(p, 'Incoterm'),
+            cotEst: impN(p, 'Cotação Estimada'),
+            procDesp: impTx(p, 'Processo Despachante'),
+            despachante: impTx(p, 'Despachante'),
+            bl: impTx(p, 'BL'),
+            conteiner: impTx(p, 'Contêiner'),
+            dPedido: impD(p, 'Data Pedido'),
+            etd: impD(p, 'ETD'),
+            eta: impD(p, 'ETA'),
+            dDesemb: impD(p, 'Data Desembaraço'),
+            dGalpao: impD(p, 'Data Galpão'),
+            obs: impTx(p, 'Observações')
+        };
+    }
+    function impParseRem(pg) {
+        const p = pg.properties;
+        return {
+            id: pg.id,
+            desc: impTx(p, 'Descrição'),
+            trading: impS(p, 'Trading'),
+            data: impD(p, 'Data'),
+            usd: impN(p, 'Valor USD') || 0,
+            rs: impN(p, 'Valor R$') || 0,
+            iof: impN(p, 'IOF R$'),
+            tarifas: impN(p, 'Tarifas R$'),
+            empresa: impTx(p, 'Empresa Pagadora'),
+            conta: impTx(p, 'Conta'),
+            comprov: impF(p, 'Comprovante'),
+            contaFin: impTx(p, 'Conta Financeiro'),
+            obs: impTx(p, 'Observações')
+        };
+    }
+    function impParseAloc(pg) {
+        const p = pg.properties;
+        return {
+            id: pg.id,
+            desc: impTx(p, 'Descrição'),
+            rem: impR(p, 'Remessa'),
+            proc: impR(p, 'Processo'),
+            usd: impN(p, 'Valor USD') || 0
+        };
+    }
+    function impParseCust(pg) {
+        const p = pg.properties;
+        return {
+            id: pg.id,
+            desc: impTx(p, 'Descrição'),
+            proc: impR(p, 'Processo'),
+            cat: impS(p, 'Categoria') || 'Outros',
+            prev: impN(p, 'Previsto R$'),
+            real: impN(p, 'Real R$'),
+            venc: impD(p, 'Vencimento'),
+            pagoEm: impD(p, 'Pago em'),
+            status: impS(p, 'Status') || 'Pendente',
+            comprov: impF(p, 'Comprovante'),
+            contaFin: impTx(p, 'Conta Financeiro'),
+            obs: impTx(p, 'Observações')
+        };
+    }
+    function impParseItem(pg) {
+        const p = pg.properties;
+        return {
+            id: pg.id,
+            sku: impTx(p, 'SKU'),
+            proc: impR(p, 'Processo'),
+            desc: impTx(p, 'Descrição'),
+            ncm: impTx(p, 'NCM'),
+            qtd: impN(p, 'Quantidade') || 0,
+            fob: impN(p, 'FOB Unit USD') || 0,
+            cbm: impN(p, 'CBM') || 0,
+            custoUnit: impN(p, 'Custo Unit R$')
+        };
+    }
+    function impParseDoc(pg) {
+        const p = pg.properties;
+        return {
+            id: pg.id,
+            nome: impTx(p, 'Nome'),
+            proc: impR(p, 'Processo'),
+            tipo: impS(p, 'Tipo') || 'Outro',
+            arquivos: impF(p, 'Arquivo'),
+            link: p['Link']?.url || '',
+            data: impD(p, 'Data')
+        };
+    }
+
+    // ─── carga ────────────────────────────────────────────────
+    async function impCarregar() {
+        const [a, b, c, d, e, f] = await Promise.all([
+        notionQuery(IMP_DB.proc), notionQuery(IMP_DB.rem), notionQuery(IMP_DB.aloc),
+        notionQuery(IMP_DB.cust), notionQuery(IMP_DB.itens), notionQuery(IMP_DB.docs)
+        ]);
+        IMP.proc = a.map(impParseProc);
+        IMP.rem = b.map(impParseRem);
+        IMP.aloc = c.map(impParseAloc);
+        IMP.cust = d.map(impParseCust);
+        IMP.itens = e.map(impParseItem);
+        IMP.docs = f.map(impParseDoc);
+        IMP.carregado = true;
+    }
+
+    function impPreencherListas() {
+        const bancos = [...document.querySelectorAll('#mov-conta option')].map(o => o.value || o.textContent).filter(v => v && v !== 'Selecione...');
+        document.getElementById('imp-lista-bancos').innerHTML = bancos.map(b => `<option value="${impEsc(b)}">`).join('');
+        document.getElementById('imp-lista-empresas').innerHTML = IMP_IMPORTADORES.concat((DADOS.empresas || []).map(e => e.nome)).filter((v, i, a) => v && a.indexOf(v) === i).map(e => `<option value="${impEsc(e)}">`).join('');
+    }
+
+    async function impIniciar(forcar) {
+        impPreencherListas();
+        const box = document.getElementById('imp-conteudo');
+        if (!IMP.carregado || forcar) {
+            box.innerHTML = '<div class="card"><div class="empty-state"><div class="ai-spinner" style="margin:0 auto 10px"></div><div class="empty-text">Carregando importações...</div></div></div>';
+            await Promise.all([impCarregar(), impBuscarCotacao()]);
+        }
+        impRender();
+        if (IMP.aberto)
+            impRenderDet();
+    }
+
+    // ─── cotação do dólar ─────────────────────────────────────
+    function impAcresc() {
+        try {
+            const v = localStorage.getItem('imp-acresc');
+            return v === null ? 0.38 : Number(v) || 0;
+        } catch (e) {
+            return 0.38;
+        }
+    }
+    function impCotProj() {
+        return IMP.cot ? IMP.cot * (1 + impAcresc() / 100) : 0;
+    }
+    async function impBuscarCotacao() {
+        try {
+            const manual = localStorage.getItem('imp-cot-manual');
+            if (manual && manual.startsWith(impHoje() + '|')) {
+                IMP.cot = Number(manual.split('|')[1]);
+                IMP.cotFonte = 'informada manualmente hoje';
+                return;
+            }
+        } catch (e) {}
+        try {
+            const r = await fetch('https://economia.awesomeapi.com.br/json/last/USD-BRL');
+            const j = await r.json();
+            const v = Number(j?.USDBRL?.bid);
+            if (v) {
+                IMP.cot = v;
+                IMP.cotFonte = 'dólar comercial (AwesomeAPI)';
+                IMP.cotHora = (j.USDBRL.create_date || '').slice(11, 16);
+                return;
+            }
+        } catch (e) {}
+        try {
+            const d = new Date();
+            const fim = `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}-${d.getFullYear()}`;
+            d.setDate(d.getDate() - 7);
+            const ini = `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}-${d.getFullYear()}`;
+            const url = `https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='${ini}'&@f='${fim}'&$format=json`;
+            const r = await fetch(url);
+            const j = await r.json();
+            const ult = (j.value || []).pop();
+            if (ult) {
+                IMP.cot = ult.cotacaoVenda;
+                IMP.cotFonte = 'PTAX Banco Central';
+                IMP.cotHora = (ult.dataHoraCotacao || '').slice(0, 16);
+            }
+        } catch (e) {}
+    }
+    function impEditarCotacao() {
+        const atual = IMP.cot ? IMP.cot.toFixed(4).replace('.', ',') : '';
+        impAbrirModal('Cotação do dólar', `
+            <p>A cotação de hoje é usada para projetar quanto vai custar o que ainda falta pagar à trading.</p>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Dólar comercial (R$)</label><input id="impc-cot" value="${
+
+        atual}" inputmode="decimal"></div>
+                <div class="fgroup"><label>Acréscimo do banco (spread + IOF) %</label><input id="impc-acr" value="${String(impAcresc()).replace('.', ',')}" inputmode="decimal"></div>
+            </div>
+            <p style="font-size:12px;color:var(--text3)">O IOF do câmbio de importação é 0,38%. Some o spread que o seu banco costuma cobrar para a projeção ficar perto do que realmente sai da conta.</p>
+            <div class="modal-actions">
+                <button class="btn-modal-secondary" onclick="impCotacaoAuto()">Usar cotação automática</button>
+                <button class="btn-modal-primary" onclick="impSalvarCotacao()">Salvar</button>
+            </div>`
+
+
+
+
+
+        );
+    }
+    function impSalvarCotacao() {
+        const v = impNumIn('impc-cot');
+        const a = impNumIn('impc-acr');
+        try {
+            if (v)
+                localStorage.setItem('imp-cot-manual', impHoje() + '|' + v);
+            localStorage.setItem('imp-acresc', String(a ?? 0));
+        } catch (e) {}
+        if (v) {
+            IMP.cot = v;
+            IMP.cotFonte = 'informada manualmente hoje';
+        }
+        impFecharModal();
+        impRender();
+        if (IMP.aberto)
+            impRenderDet();
+    }
+    async function impCotacaoAuto() {
+        try {
+            localStorage.removeItem('imp-cot-manual');
+        } catch (e) {}
+        IMP.cot = 0;
+        await impBuscarCotacao();
+        impFecharModal();
+        impRender();
+        if (IMP.aberto)
+            impRenderDet();
+    }
+
+    // ─── cálculos ─────────────────────────────────────────────
+    const impVet = r => (r && r.usd ? r.rs / r.usd : 0);
+    const impValCusto = c => (c.real !== null && c.real !== undefined ? c.real : (c.prev || 0));
+    const impAberto = p => !IMP_FECHADAS.includes(p.etapa);
+
+    function impCalc(p) {
+        const al = IMP.aloc.filter(a => a.proc === p.id);
+        let usdPago = 0,
+            rsPago = 0;
+        al.forEach(a => {
+            const r = IMP.rem.find(x => x.id === a.rem);
+            usdPago += a.usd || 0;
+            rsPago += (a.usd || 0) * impVet(r);
+        });
+        const usdTotal = p.usd || 0;
+        const usdAberto = Math.max(0, usdTotal - usdPago);
+        const cotRef = impCotProj() || p.cotEst || 0;
+        const rsAberto = usdAberto * cotRef;
+        const cs = IMP.cust.filter(c => c.proc === p.id);
+        const custosPagos = impSoma(cs.filter(c => c.status === 'Pago').map(impValCusto));
+        const custosPend = impSoma(cs.filter(c => c.status !== 'Pago').map(impValCusto));
+        const custosTot = custosPagos + custosPend;
+        const custosLog = impSoma(cs.filter(c => IMP_CATS_LOG.includes(c.cat)).map(impValCusto));
+        const impostos = impSoma(cs.filter(c => IMP_CATS_IMPOSTO.includes(c.cat)).map(impValCusto));
+        const prevTot = impSoma(cs.map(c => c.prev || 0));
+        const temReal = cs.some(c => c.real !== null && c.real !== undefined);
+        const total = rsPago + rsAberto + custosTot;
+        const pago = rsPago + custosPagos;
+        const falta = rsAberto + custosPend;
+        const cotMedia = usdPago ? rsPago / usdPago : 0;
+        const variacao = (usdPago && p.cotEst) ? rsPago - usdPago * p.cotEst : null;
+        const fator = usdTotal ? total / usdTotal : 0;
+        return {
+            al,
+            usdPago,
+            rsPago,
+            usdTotal,
+            usdAberto,
+            cotRef,
+            rsAberto,
+            cs,
+            custosPagos,
+            custosPend,
+            custosTot,
+            custosLog,
+            impostos,
+            prevTot,
+            temReal,
+            total,
+            pago,
+            falta,
+            cotMedia,
+            variacao,
+            fator
+        };
+    }
+
+    function impSaldoTrading(t) {
+        const rems = IMP.rem.filter(r => r.trading === t);
+        const enviado = impSoma(rems.map(r => r.usd));
+        const enviadoRs = impSoma(rems.map(r => r.rs));
+        const ids = new Set(rems.map(r => r.id));
+        const alocado = impSoma(IMP.aloc.filter(a => ids.has(a.rem)).map(a => a.usd));
+        const aPagar = impSoma(IMP.proc.filter(p => p.trading === t && impAberto(p)).map(p => impCalc(p).usdAberto));
+        return {
+            enviado,
+            enviadoRs,
+            alocado,
+            credito: enviado - alocado,
+            aPagar
+        };
+    }
+
+    // ─── navegação interna ────────────────────────────────────
+    function impAba(aba) {
+        IMP.aba = aba;
+        impRender();
+    }
+
+    function impRender() {
+        document.querySelectorAll('#imp-tabs .imp-tab').forEach(b => b.classList.toggle('on', b.dataset.aba === IMP.aba));
+        const cot = document.getElementById('imp-cot');
+        if (cot) {
+            cot.innerHTML = IMP.cot
+            ? `<span>US$ 1 = <b>${impCotFmt(IMP.cot)}</b></span><small>${impEsc(IMP.cotFonte)}${IMP.cotHora ? ' · ' + impEsc(IMP.cotHora) : ''} · projeção ${impCotFmt(impCotProj())}</small>`
+            : '<span>Cotação indisponível</span><small>toque para informar</small>';
+        }
+        const abertos = IMP.proc.filter(impAberto).length;
+        document.getElementById('imp-subtitle').textContent = `${abertos} processo${abertos === 1 ? '' : 's'} em andamento · ${IMP.proc.length} no total`;
+        if (IMP.aba === 'painel')
+            impRenderPainel();
+        if (IMP.aba === 'processos')
+            impRenderProcessos();
+        if (IMP.aba === 'remessas')
+            impRenderRemessas();
+    }
+
+    // ─── PAINEL ───────────────────────────────────────────────
+    function impRenderPainel() {
+        const abertos = IMP.proc.filter(impAberto);
+        const calc = abertos.map(p => ({
+            p,
+            c: impCalc(p)
+        }));
+        const capital = impSoma(calc.map(x => x.c.total));
+        const pago = impSoma(calc.map(x => x.c.pago));
+        const falta = impSoma(calc.map(x => x.c.falta));
+        const usdAberto = impSoma(calc.map(x => x.c.usdAberto));
+        const rsAberto = impSoma(calc.map(x => x.c.rsAberto));
+        const custPend = impSoma(calc.map(x => x.c.custosPend));
+        const pct = capital ? Math.round(pago / capital * 100) : 0;
+        const hoje = impHoje();
+
+        // contêineres por etapa
+        const etapas = IMP_ETAPAS.filter(e => !IMP_FECHADAS.includes(e)).map(e => {
+            const n = abertos.filter(p => p.etapa === e).length;
+            return `<div class="imp-etapa ${n ? 'on' : ''}" onclick="IMP.filtroEtapa='${e}';impAba('processos')"><b>${n}</b><span>${e}</span></div>`;
+        }).join('');
+
+        // saldo com cada trading
+        const tradings = IMP_TRADINGS.map(t => {
+            const s = impSaldoTrading(t);
+            return `<div class="imp-trading">
+                <div class="imp-trading-nome">${t}</div>
+                <div class="imp-linha"><span>Enviado</span><b>${impUSD(s.enviado)}</b></div>
+                <div class="imp-linha"><span>Usado nos processos</span><b>${impUSD(s.alocado)}</b></div>
+                <div class="imp-linha ${Math.abs(s.credito) > 0.5 ? 'destaque' : ''}"><span>${s.credito >= 0 ? 'Crédito parado na trading' : 'Alocado acima do enviado'}</span><b style="color:${Math.abs(s.credito) < 0.5 ? 'var(--text2)' : s.credito > 0 ? 'var(--yellow)' : 'var(--red)'}">${impUSD(s.credito)}</b></div>
+                <div class="imp-linha"><span>Falta pagar (processos abertos)</span><b style="color:var(--red)">${impUSD(s.aPagar)}</b></div>
+            </div>`
+            ;
+        }).join('');
+
+        // próximos pagamentos
+        const pend = [];
+        IMP.cust.filter(c => c.status !== 'Pago').forEach(c => {
+            const p = IMP.proc.find(x => x.id === c.proc);
+            if (p && !impAberto(p))
+                return;
+            pend.push({
+                data: c.venc,
+                proc: p,
+                desc: `${c.desc}`,
+                cat: c.cat,
+                valor: impValCusto(c),
+                tipo: 'brasil'
+            });
+        });
+        calc.filter(x => x.c.usdAberto > 0.5).forEach(x => pend.push({
+            data: '',
+            proc: x.p,
+            desc: `Saldo à trading ${x.p.trading || ''} — ${impUSD(x.c.usdAberto)}`,
+            cat: 'Trading',
+            valor: x.c.rsAberto,
+            tipo: 'trading'
+        }));
+        // agrupa custos do mesmo processo e vencimento (ex.: numerário)
+        const grupos = {};
+        pend.forEach(x => {
+            const k = x.tipo === 'brasil' ? `${x.proc?.id}|${x.data}` : `t|${x.proc?.id}`;
+            if (!grupos[k])
+                grupos[k] = {
+                    ...x,
+                    itens: 0,
+                    valor: 0
+                };
+            grupos[k].valor += x.valor;
+            grupos[k].itens++;
+        });
+        const lista = Object.values(grupos).sort((a, b) => (a.data || '9999').localeCompare(b.data || '9999'));
+        const linhasPend = lista.map(x => {
+            const atras = x.data && x.data < hoje;
+            const desc = x.tipo === 'brasil' && x.itens > 1 ? `${x.itens} custos no Brasil (numerário/impostos)` : x.desc;
+            return `<tr style="cursor:pointer" onclick="impAbrirProc('${x.proc?.id}','${x.tipo === 'trading' ? 'trading' : 'custos'}')">
+                <td style="${atras ? 'color:var(--red);font-weight:600' : ''}">${x.data ? fmtData(x.data) + (atras ? ' · atrasado' : '') : '<span style="color:var(--text3)">sem data</span>'}</td>
+                <td>${impEsc(x.proc?.nome || '—')}</td>
+                <td>${impEsc(desc)}</td>
+                <td style="text-align:right;font-weight:600">${impBRL(x.valor)}${x.tipo === 'trading' ? '<br><small style="color:var(--text3);font-weight:400">pela cotação de hoje</small>' : ''}</td>
+            </tr>`
+            ;
+        }).join('');
+
+        // histórico
+        const hist = IMP.proc.slice().sort((a, b) => (b.dPedido || b.eta || '').localeCompare(a.dPedido || a.eta || '')).map(p => {
+            const c = impCalc(p);
+            return `<tr style="cursor:pointer" onclick="impAbrirProc('${p.id}')">
+                <td><b>${impEsc(p.nome)}</b><br><small style="color:var(--text3)">${impEsc(p.importador || '—')}${p.trading ? ' · ' + impEsc(p.trading) : ''}</small></td>
+                <td><span class="imp-pill e-${IMP_ETAPAS.indexOf(p.etapa)}">${impEsc(p.etapa)}</span></td>
+                <td style="text-align:right">${p.usd ? impUSD(p.usd) : '—'}</td>
+                <td style="text-align:right">${impBRL(c.total)}</td>
+                <td style="text-align:right">${c.fator ? 'R$ ' + c.fator.toFixed(2).replace('.', ',') : '—'}</td>
+                <td style="text-align:right">${c.total ? Math.round(c.pago / c.total * 100) + '%' : '—'}</td>
+            </tr>`
+            ;
+        }).join('');
+
+        document.getElementById('imp-conteudo').innerHTML = `
+            <div class="metrics-grid">
+                <div class="metric-card info"><div class="metric-label">Capital em importação</div><div class="metric-value">${
+        impBRL(capital)}</div><div class="metric-sub">${abertos.length} processo${abertos.length === 1 ? '' : 's'} em andamento</div></div>
+                <div class="metric-card success"><div class="metric-label">Já pago</div><div class="metric-value" style="color:var(--green)">${impBRL(pago)}</div><div class="metric-sub">${pct}% do capital</div></div>
+                <div class="metric-card danger"><div class="metric-label">Falta pagar</div><div class="metric-value danger">${impBRL(falta)}</div><div class="metric-sub">${impUSD(usdAberto)} à trading + ${impBRL(custPend)} no Brasil</div></div>
+                <div class="metric-card warning"><div class="metric-label">Saldo à trading em R$</div><div class="metric-value warning">${impBRL(rsAberto)}</div><div class="metric-sub">projeção ${impCotFmt(impCotProj())}</div></div>
+            </div>
+            <div class="imp-barra"><div style="width:${
+        pct}%"></div></div>
+            <div class="card" style="margin-bottom:1.25rem"><div class="card-header"><div class="card-title">Contêineres por etapa</div></div><div class="card-body"><div class="imp-etapas">${etapas}</div></div></div>
+            <div class="imp-grid2">
+                <div class="card"><div class="card-header"><div class="card-title">Conta corrente com as tradings</div></div><div class="card-body"><div class="imp-tradings">${
+        tradings}</div></div></div>
+                <div class="card"><div class="card-header"><div class="card-title">Próximos pagamentos</div></div><div class="card-body" style="padding:0;overflow-x:auto">
+                    ${
+        linhasPend ? `<table class="data-table"><thead><tr><th>Quando</th><th>Processo</th><th>O quê</th><th style="text-align:right">Valor</th></tr></thead><tbody>${linhasPend}</tbody></table>` : '<div class="empty-state"><div class="empty-text">Nada pendente 🎉</div></div>'}
+                </div></div>
+            </div>
+            <div class="card" style="margin-top:1.25rem"><div class="card-header"><div class="card-title">Todos os processos</div><small style="color:var(--text3)">R$ por US$ 1 = quanto cada dólar de mercadoria custou nacionalizado</small></div>
+                <div class="card-body" style="padding:0;overflow-x:auto">${
+
+
+        hist ? `<table class="data-table"><thead><tr><th>Processo</th><th>Etapa</th><th style="text-align:right">Mercadoria</th><th style="text-align:right">Custo total</th><th style="text-align:right">R$ por US$ 1</th><th style="text-align:right">Pago</th></tr></thead><tbody>${hist}</tbody></table>` : '<div class="empty-state"><div class="empty-text">Nenhum processo lançado ainda</div></div>'}</div>
+            </div>`
+        ;
+    }
+
+    // ─── PROCESSOS ────────────────────────────────────────────
+    function impRenderProcessos() {
+        let l = IMP.proc.slice();
+        if (IMP.filtroImp !== 'todos')
+            l = l.filter(p => p.importador === IMP.filtroImp);
+        if (IMP.filtroEtapa === 'abertos')
+            l = l.filter(impAberto);
+        else if (IMP.filtroEtapa !== 'todas')
+            l = l.filter(p => p.etapa === IMP.filtroEtapa);
+        l.sort((a, b) => IMP_ETAPAS.indexOf(a.etapa) - IMP_ETAPAS.indexOf(b.etapa) || (a.eta || '9').localeCompare(b.eta || '9'));
+        const cards = l.map(p => {
+            const c = impCalc(p);
+            const pct = c.total ? Math.round(c.pago / c.total * 100) : 0;
+            return `<div class="imp-card" onclick="impAbrirProc('${p.id}')">
+                <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start">
+                    <div><div class="imp-card-tit">${
+            impEsc(p.nome)}</div><div class="imp-card-sub">${impEsc(p.importador || '—')}${p.trading ? ' · ' + impEsc(p.trading) : ''}${p.fornecedor ? ' · ' + impEsc(p.fornecedor) : ''}</div></div>
+                    <span class="imp-pill e-${IMP_ETAPAS.indexOf(p.etapa)}">${impEsc(p.etapa)}</span>
+                </div>
+                <div class="imp-card-nums">
+                    <div><small>Mercadoria</small><b>${
+
+            p.usd ? impUSD(p.usd) : '—'}</b></div>
+                    <div><small>Custo total</small><b>${impBRL(c.total)}</b></div>
+                    <div><small>Falta pagar</small><b style="color:${c.falta > 0.5 ? 'var(--red)' : 'var(--green)'}">${impBRL(c.falta)}</b></div>
+                </div>
+                <div class="imp-barra fina"><div style="width:${
+            pct}%"></div></div>
+                <div class="imp-card-sub">${pct}% pago${p.eta ? ' · ETA ' + fmtData(p.eta) : ''}${p.procDesp ? ' · ' + impEsc(p.procDesp) : ''}</div>
+            </div>`
+            ;
+        }).join('');
+        const optEt = ['abertos', 'todas'].concat(IMP_ETAPAS).map(e => `<option value="${e}" ${IMP.filtroEtapa === e ? 'selected' : ''}>${e === 'abertos' ? 'Em andamento' : e === 'todas' ? 'Todas as etapas' : e}</option>`).join('');
+        const optImp = ['todos'].concat(IMP_IMPORTADORES).map(e => `<option value="${e}" ${IMP.filtroImp === e ? 'selected' : ''}>${e === 'todos' ? 'Todos os importadores' : e}</option>`).join('');
+        document.getElementById('imp-conteudo').innerHTML = `
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1rem">
+                <select class="res-select" onchange="IMP.filtroEtapa=this.value;impRenderProcessos()">${
+        optEt}</select>
+                <select class="res-select" onchange="IMP.filtroImp=this.value;impRenderProcessos()">${optImp}</select>
+            </div>
+            <div class="imp-cards">${
+        cards || '<div class="card"><div class="empty-state"><div class="empty-text">Nenhum processo neste filtro</div></div></div>'}</div>`;
+    }
+
+    // ─── REMESSAS ─────────────────────────────────────────────
+    function impRenderRemessas() {
+        const linhas = IMP.rem.slice().sort((a, b) => (b.data || '').localeCompare(a.data || '')).map(r => {
+            const al = IMP.aloc.filter(a => a.rem === r.id);
+            const alocado = impSoma(al.map(a => a.usd));
+            const livre = r.usd - alocado;
+            const destinos = al.map(a => {
+                const p = IMP.proc.find(x => x.id === a.proc);
+                return `${impEsc(p?.nome || '?')} (${impUSD(a.usd)})`;
+            }).join('<br>');
+            return `<tr style="cursor:pointer" onclick="impFormRemessa('${r.id}')">
+                <td>${fmtData(r.data)}</td>
+                <td>${impEsc(r.trading)}</td>
+                <td style="text-align:right">${impUSD(r.usd)}</td>
+                <td style="text-align:right">${impBRL(r.rs)}</td>
+                <td style="text-align:right">${impCotFmt(impVet(r))}</td>
+                <td style="font-size:12px">${destinos || '<span style="color:var(--text3)">não alocada</span>'}${Math.abs(livre) > 0.5 ? `<br><b style="color:${livre > 0 ? 'var(--yellow)' : 'var(--red)'}">${livre > 0 ? 'sobra' : 'excesso'} ${impUSD(Math.abs(livre))}</b>` : ''}</td>
+                <td>${r.comprov.length ? r.comprov.map(f => `<a href="${impEsc(f.url)}" target="_blank" onclick="event.stopPropagation()" class="notion-link">📎</a>`).join(' ') : ''}</td>
+            </tr>`
+            ;
+        }).join('');
+        const totUsd = impSoma(IMP.rem.map(r => r.usd));
+        const totRs = impSoma(IMP.rem.map(r => r.rs));
+        document.getElementById('imp-conteudo').innerHTML = `
+            <div class="metrics-grid">
+                <div class="metric-card info"><div class="metric-label">Total enviado</div><div class="metric-value">${
+        impUSD(totUsd)}</div><div class="metric-sub">${IMP.rem.length} remessa${IMP.rem.length === 1 ? '' : 's'}</div></div>
+                <div class="metric-card"><div class="metric-label">Saiu das contas</div><div class="metric-value">${impBRL(totRs)}</div><div class="metric-sub">com IOF e tarifas</div></div>
+                <div class="metric-card warning"><div class="metric-label">Câmbio médio efetivo</div><div class="metric-value warning">${impCotFmt(totUsd ? totRs / totUsd : 0)}</div><div class="metric-sub">o que cada dólar custou de verdade</div></div>
+            </div>
+            <div class="card"><div class="card-header"><div class="card-title">Remessas à trading</div><button class="btn-outline" style="padding:6px 12px;font-size:12px" onclick="impFormRemessa()">+ Nova remessa</button></div>
+                <div class="card-body" style="padding:0;overflow-x:auto">${
+
+        linhas ? `<table class="data-table"><thead><tr><th>Data</th><th>Trading</th><th style="text-align:right">US$</th><th style="text-align:right">R$ debitado</th><th style="text-align:right">Câmbio efetivo</th><th>Para quais processos</th><th></th></tr></thead><tbody>${linhas}</tbody></table>` : '<div class="empty-state"><div class="empty-text">Nenhuma remessa lançada</div></div>'}</div>
+            </div>`
+        ;
+    }
+
+    // ─── DETALHE DO PROCESSO ──────────────────────────────────
+    function impAbrirProc(id, sub) {
+        if (!id || id === 'undefined')
+            return;
+        IMP.aberto = id;
+        if (sub)
+            IMP.sub = sub;
+        impRenderDet();
+        document.getElementById('imp-det').classList.add('open');
+    }
+    function impFecharDet() {
+        document.getElementById('imp-det').classList.remove('open');
+        IMP.aberto = null;
+    }
+    function impSub(s) {
+        IMP.sub = s;
+        impRenderDet();
+    }
+
+    function impRenderDet() {
+        const p = IMP.proc.find(x => x.id === IMP.aberto);
+        if (!p)
+            return impFecharDet();
+        const c = impCalc(p);
+        const optEt = IMP_ETAPAS.map(e => `<option ${p.etapa === e ? 'selected' : ''}>${e}</option>`).join('');
+        const subs = [['trading', 'Trading'], ['custos', 'Custos Brasil'], ['itens', 'Itens e custo'], ['docs', 'Documentos'], ['dados', 'Dados']];
+        let corpo = '';
+        if (IMP.sub === 'trading')
+            corpo = impDetTrading(p, c);
+        if (IMP.sub === 'custos')
+            corpo = impDetCustos(p, c);
+        if (IMP.sub === 'itens')
+            corpo = impDetItens(p, c);
+        if (IMP.sub === 'docs')
+            corpo = impDetDocs(p);
+        if (IMP.sub === 'dados')
+            corpo = impDetDados(p);
+        const varTxt = c.variacao === null ? '' : `<small style="color:${c.variacao > 0 ? 'var(--red)' : 'var(--green)'}">${c.variacao > 0 ? '+' : '−'}${impBRL(Math.abs(c.variacao))} vs. estimado</small>`;
+        document.getElementById('imp-det-corpo').innerHTML = `
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:1rem">
+                <div><h3 style="margin:0">${
+        impEsc(p.nome)}</h3><div style="font-size:12px;color:var(--text3);margin-top:3px">${impEsc(p.importador || 'importador não definido')}${p.trading ? ' · ' + impEsc(p.trading) : ''}${p.procDesp ? ' · ' + impEsc(p.procDesp) : ''}</div></div>
+                <div style="display:flex;gap:8px;align-items:center">
+                    <select class="res-select" onchange="impMudarEtapa('${
+        p.id}',this.value)">${optEt}</select>
+                    <button onclick="impFecharDet()" style="background:none;border:none;color:var(--text2);cursor:pointer;font-size:22px;padding:4px">×</button>
+                </div>
+            </div>
+            <div class="imp-mini">
+                <div><small>Custo total</small><b>${
+
+
+
+        impBRL(c.total)}</b><small>${c.temReal ? 'com valores reais' : 'estimado'}</small></div>
+                <div><small>Já pago</small><b style="color:var(--green)">${impBRL(c.pago)}</b></div>
+                <div><small>Falta pagar</small><b style="color:${c.falta > 0.5 ? 'var(--red)' : 'var(--green)'}">${impBRL(c.falta)}</b>${c.usdAberto > 0.5 ? `<small>${impUSD(c.usdAberto)} à trading</small>` : ''}</div>
+                <div><small>R$ por US$ 1</small><b>${c.fator ? 'R$ ' + c.fator.toFixed(2).replace('.', ',') : '—'}</b><small>${c.fator ? 'multiplicador sobre o FOB' : 'informe o valor US$'}</small></div>
+                <div><small>Câmbio médio pago</small><b>${impCotFmt(c.cotMedia)}</b>${varTxt}</div>
+            </div>
+            <div class="imp-tabs" style="margin:1rem 0">${
+        subs.map(([k, n]) => `<button class="imp-tab ${IMP.sub === k ? 'on' : ''}" onclick="impSub('${k}')">${n}</button>`).join('')}</div>
+            ${corpo}`;
+    }
+
+    function impDetTrading(p, c) {
+        const linhas = c.al.map(a => {
+            const r = IMP.rem.find(x => x.id === a.rem);
+            return `<tr style="cursor:pointer" onclick="impFormRemessa('${r?.id}')"><td>${fmtData(r?.data)}</td><td>${impEsc(r?.desc || '')}</td><td style="text-align:right">${impUSD(a.usd)}</td><td style="text-align:right">${impCotFmt(impVet(r))}</td><td style="text-align:right">${impBRL(a.usd * impVet(r))}</td></tr>`;
+        }).join('');
+        return `
+            <div class="imp-mini" style="margin-bottom:1rem">
+                <div><small>Valor da PI</small><b>${
+        p.usd ? impUSD(p.usd) : '—'}</b>${!p.usd ? `<small><a href="#" onclick="impFormProc('${p.id}');return false">informar</a></small>` : ''}</div>
+                <div><small>Pago à trading</small><b>${impUSD(c.usdPago)}</b><small>${impBRL(c.rsPago)}</small></div>
+                <div><small>Falta pagar</small><b style="color:${c.usdAberto > 0.5 ? 'var(--red)' : 'var(--green)'}">${impUSD(c.usdAberto)}</b><small>≈ ${impBRL(c.rsAberto)} hoje</small></div>
+                <div><small>Cotação estimada</small><b>${impCotFmt(p.cotEst)}</b></div>
+            </div>
+            <div class="card"><div class="card-header"><div class="card-title">Remessas usadas neste processo</div><button class="btn-outline" style="padding:6px 12px;font-size:12px" onclick="impFormRemessa(null,'${
+        p.id}')">+ Remessa para este processo</button></div>
+            <div class="card-body" style="padding:0;overflow-x:auto">${linhas ? `<table class="data-table"><thead><tr><th>Data</th><th>Remessa</th><th style="text-align:right">US$</th><th style="text-align:right">Câmbio</th><th style="text-align:right">R$</th></tr></thead><tbody>${linhas}</tbody></table>` : '<div class="empty-state"><div class="empty-text">Nenhuma remessa alocada ainda</div></div>'}</div></div>`;
+    }
+
+    function impDetCustos(p, c) {
+        const hoje = impHoje();
+        const linhas = c.cs.slice().sort((a, b) => IMP_CATS.indexOf(a.cat) - IMP_CATS.indexOf(b.cat)).map(x => {
+            const atras = x.status !== 'Pago' && x.venc && x.venc < hoje;
+            const dif = x.real !== null && x.prev !== null ? x.real - x.prev : null;
+            return `<tr>
+                <td><b>${impEsc(x.desc)}</b>${x.cat !== x.desc ? `<br><small style="color:var(--text3)">${impEsc(x.cat)}</small>` : ''}</td>
+                <td style="text-align:right">${x.prev !== null ? impBRL(x.prev) : '—'}</td>
+                <td style="text-align:right">${x.real !== null ? impBRL(x.real) : '—'}${dif ? `<br><small style="color:${dif > 0 ? 'var(--red)' : 'var(--green)'}">${dif > 0 ? '+' : '−'}${impBRL(Math.abs(dif))}</small>` : ''}</td>
+                <td style="${atras ? 'color:var(--red)' : ''}">${x.status === 'Pago' ? `<span class="badge badge-green">Pago ${x.pagoEm ? fmtData(x.pagoEm) : ''}</span>` : `<span class="badge ${atras ? 'badge-red' : 'badge-yellow'}">${x.venc ? fmtData(x.venc) : 'Pendente'}</span>`}</td>
+                <td style="white-space:nowrap">${x.comprov.map(f => `<a href="${impEsc(f.url)}" target="_blank" class="notion-link">📎</a>`).join(' ')} <button class="imp-mini-btn" onclick="impFormCusto('${x.id}')">editar</button></td>
+            </tr>`
+            ;
+        }).join('');
+        const realTot = impSoma(c.cs.map(impValCusto));
+        return `
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1rem">
+                <button class="btn-outline" style="padding:7px 12px;font-size:12px" onclick="impFormCusto(null,'${
+        p.id}')">+ Custo</button>
+                <button class="btn-outline" style="padding:7px 12px;font-size:12px" onclick="impNumerarioIA('${p.id}')">📄 Ler numerário com IA</button>
+                <button class="btn-outline" style="padding:7px 12px;font-size:12px" onclick="impFormPagar('${p.id}')" ${c.custosPend ? '' : 'disabled'}>✓ Registrar pagamento</button>
+            </div>
+            <div class="imp-mini" style="margin-bottom:1rem">
+                <div><small>Previsto (numerário)</small><b>${
+
+        impBRL(c.prevTot)}</b></div>
+                <div><small>${c.temReal ? 'Real / atual' : 'Atual'}</small><b>${impBRL(realTot)}</b>${c.temReal && c.prevTot ? `<small style="color:${realTot > c.prevTot ? 'var(--red)' : 'var(--green)'}">${realTot > c.prevTot ? '+' : '−'}${impBRL(Math.abs(realTot - c.prevTot))}</small>` : ''}</div>
+                <div><small>Impostos</small><b>${impBRL(c.impostos)}</b></div>
+                <div><small>Logística</small><b>${impBRL(c.custosLog)}</b></div>
+                <div><small>Pendente</small><b style="color:${c.custosPend ? 'var(--red)' : 'var(--green)'}">${impBRL(c.custosPend)}</b></div>
+            </div>
+            <div class="card"><div class="card-body" style="padding:0;overflow-x:auto">${
+        linhas ? `<table class="data-table"><thead><tr><th>Custo</th><th style="text-align:right">Previsto</th><th style="text-align:right">Real</th><th>Status</th><th></th></tr></thead><tbody>${linhas}</tbody></table>` : '<div class="empty-state"><div class="empty-text">Nenhum custo lançado. Use "Ler numerário com IA" para lançar tudo de uma vez.</div></div>'}</div></div>
+            <p style="font-size:12px;color:var(--text3);margin-top:8px">Quando chegar a prestação de contas do despachante, preencha o valor real de cada linha. O custo do processo usa o real quando existe e o previsto quando não.</p>`
+        ;
+    }
+
+    function impCusteio(p, c) {
+        const itens = IMP.itens.filter(i => i.proc === p.id);
+        const fobTot = impSoma(itens.map(i => i.qtd * i.fob));
+        const cbmTot = impSoma(itens.map(i => i.cbm));
+        const usarCbm = IMP.rateio === 'cbm' && cbmTot > 0;
+        const baseFob = c.rsPago + c.rsAberto + (c.custosTot - (usarCbm ? c.custosLog : 0));
+        const baseCbm = usarCbm ? c.custosLog : 0;
+        return itens.map(i => {
+            const sFob = fobTot ? (i.qtd * i.fob) / fobTot : 0;
+            const sCbm = cbmTot ? i.cbm / cbmTot : 0;
+            const total = baseFob * sFob + baseCbm * sCbm;
+            return {
+                ...i,
+                fobLinha: i.qtd * i.fob,
+                total,
+                unit: i.qtd ? total / i.qtd : 0
+            };
+        });
+    }
+
+    function impDetItens(p, c) {
+        const rows = impCusteio(p, c);
+        const fobTot = impSoma(rows.map(r => r.fobLinha));
+        const linhas = rows.map(r => `<tr>
+            <td><b>${impEsc(r.sku)}</b><br><small style="color:var(--text3)">${impEsc(r.desc)}${r.ncm ? ' · NCM ' + impEsc(r.ncm) : ''}</small></td>
+            <td style="text-align:right">${Number(r.qtd).toLocaleString('pt-BR')}</td>
+            <td style="text-align:right">${impUSD(r.fob)}</td>
+            <td style="text-align:right">${impUSD(r.fobLinha)}</td>
+            <td style="text-align:right">${r.cbm ? String(r.cbm).replace('.', ',') : '—'}</td>
+            <td style="text-align:right;font-weight:700;color:var(--accent)">${impBRL(r.unit)}${r.custoUnit !== null && Math.abs(r.custoUnit - r.unit) > 0.01 ? `<br><small style="color:var(--text3);font-weight:400">salvo: ${impBRL(r.custoUnit)}</small>` : ''}</td>
+            <td style="text-align:right">${impBRL(r.total)}</td>
+            <td><button class="imp-mini-btn" onclick="impFormItem('${r.id}')">editar</button></td>
+        </tr>`
+        ).join('');
+        const aviso = p.usd && fobTot && Math.abs(p.usd - fobTot) > 1
+        ? `<div class="dev-alerta" style="margin-bottom:1rem">A soma dos itens (${impUSD(fobTot)}) é diferente do valor da PI no processo (${impUSD(p.usd)}). <a href="#" onclick="impUsarFobItens('${p.id}',${fobTot});return false">Usar a soma dos itens</a></div>`
+        : (!p.usd && fobTot ? `<div class="dev-alerta" style="margin-bottom:1rem">O processo está sem valor em US$. <a href="#" onclick="impUsarFobItens('${p.id}',${fobTot});return false">Usar a soma dos itens (${impUSD(fobTot)})</a></div>` : '');
+        return `
+            ${aviso}
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1rem;align-items:center">
+                <button class="btn-outline" style="padding:7px 12px;font-size:12px" onclick="impFormItem(null,'${
+        p.id}')">+ Item</button>
+                <button class="btn-outline" style="padding:7px 12px;font-size:12px" onclick="document.getElementById('imp-pl-file').click()">📊 Importar packing list (Excel)</button>
+                <input type="file" id="imp-pl-file" accept=".xlsx,.xls,.csv" style="display:none" onchange="impLerPackingList(this.files[0],'${
+        p.id}');this.value=''">
+                <select class="res-select" onchange="IMP.rateio=this.value;impRenderDet()">
+                    <option value="fob" ${
+        IMP.rateio === 'fob' ? 'selected' : ''}>Rateio de tudo pelo valor FOB</option>
+                    <option value="cbm" ${IMP.rateio === 'cbm' ? 'selected' : ''}>Frete/armazenagem pelo volume (CBM)</option>
+                </select>
+            </div>
+            <div class="card"><div class="card-body" style="padding:0;overflow-x:auto">${
+
+        linhas ? `<table class="data-table"><thead><tr><th>SKU</th><th style="text-align:right">Qtd</th><th style="text-align:right">FOB un.</th><th style="text-align:right">FOB total</th><th style="text-align:right">CBM</th><th style="text-align:right">Custo un. nacionalizado</th><th style="text-align:right">Custo total</th><th></th></tr></thead><tbody>${linhas}</tbody></table>` : '<div class="empty-state"><div class="empty-text">Nenhum item. Importe o packing list em Excel ou adicione manualmente.</div></div>'}</div></div>
+            ${rows.length ? `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:1rem">
+                <button class="btn-save" style="width:auto;padding:9px 16px;margin:0" onclick="impSalvarCustos('${p.id}')">Salvar custo unitário no Notion</button>
+                <button class="btn-outline" style="padding:9px 14px;font-size:13px" onclick="impCopiarCustos('${p.id}')">Copiar SKU + custo</button>
+            </div>` : ''}
+            <p style="font-size:12px;color:var(--text3);margin-top:8px">O custo inclui o que foi pago à trading (pelo câmbio efetivo de cada remessa), o saldo em aberto pela cotação de hoje e todos os custos no Brasil. ${c.temReal ? '' : 'Ainda são valores previstos; quando entrar a prestação de contas, o custo se ajusta sozinho.'}</p>`;
+    }
+
+    function impDetDocs(p) {
+        const docs = IMP.docs.filter(d => d.proc === p.id).sort((a, b) => IMP_DOC_TIPOS.indexOf(a.tipo) - IMP_DOC_TIPOS.indexOf(b.tipo));
+        const comprovs = [];
+        IMP.cust.filter(c => c.proc === p.id && c.comprov.length).forEach(c => c.comprov.forEach(f => comprovs.push({
+            nome: `${c.desc} — ${f.nome}`,
+            url: f.url
+        })));
+        IMP.aloc.filter(a => a.proc === p.id).forEach(a => {
+            const r = IMP.rem.find(x => x.id === a.rem);
+            (r?.comprov || []).forEach(f => comprovs.push({
+                nome: `Remessa ${fmtData(r.data)} — ${f.nome}`,
+                url: f.url
+            }));
+        });
+        const linhas = docs.map(d => `<div class="imp-doc">
+            <span class="imp-pill">${impEsc(d.tipo)}</span>
+            <div style="flex:1;min-width:0"><b>${impEsc(d.nome)}</b>${d.data ? `<small style="color:var(--text3)"> · ${fmtData(d.data)}</small>` : ''}</div>
+            ${d.arquivos.map(f => `<a href="${impEsc(f.url)}" target="_blank" class="notion-link">abrir</a>`).join(' ')}
+            ${d.link ? `<a href="${impEsc(d.link)}" target="_blank" class="notion-link">link</a>` : ''}
+            <button class="imp-mini-btn" onclick="impExcluirDoc('${d.id}')">excluir</button>
+        </div>`
+        ).join('');
+        return `
+            <div style="margin-bottom:1rem"><button class="btn-outline" style="padding:7px 12px;font-size:12px" onclick="impFormDoc('${p.id}')">+ Documento</button></div>
+            <div class="card"><div class="card-body">${linhas || '<div class="empty-text" style="color:var(--text3)">Nenhum documento ainda.</div>'}</div></div>
+            ${comprovs.length ? `<div class="card" style="margin-top:1rem"><div class="card-header"><div class="card-title">Comprovantes anexados em remessas e custos</div></div><div class="card-body">${comprovs.map(f => `<div class="imp-doc"><span class="imp-pill">Comprovante</span><div style="flex:1">${impEsc(f.nome)}</div><a href="${impEsc(f.url)}" target="_blank" class="notion-link">abrir</a></div>`).join('')}</div></div>` : ''}
+            <p style="font-size:12px;color:var(--text3);margin-top:8px">Os links dos arquivos do Notion expiram depois de 1 hora. Se um link não abrir, toque em ↻ Atualizar.</p>`
+        ;
+    }
+
+    function impDetDados(p) {
+        const campo = (n, v) => `<div class="imp-campo"><small>${n}</small><span>${v || '—'}</span></div>`;
+        return `<div class="card"><div class="card-body"><div class="imp-campos">
+            ${campo('Importador', impEsc(p.importador))}${campo('Trading', impEsc(p.trading))}${campo('Fornecedor', impEsc(p.fornecedor))}
+            ${campo('PI', impEsc(p.pi))}${campo('Valor da PI', p.usd ? impUSD(p.usd) : '')}${campo('Incoterm', impEsc(p.incoterm))}
+            ${campo('Cotação estimada', p.cotEst ? impCotFmt(p.cotEst) : '')}${campo('Despachante', impEsc(p.despachante))}${campo('Processo despachante', impEsc(p.procDesp))}
+            ${campo('BL', impEsc(p.bl))}${campo('Contêiner', impEsc(p.conteiner))}${campo('Data do pedido', p.dPedido ? fmtData(p.dPedido) : '')}
+            ${campo('Embarque (ETD)', p.etd ? fmtData(p.etd) : '')}${campo('Chegada (ETA)', p.eta ? fmtData(p.eta) : '')}${campo('Desembaraço', p.dDesemb ? fmtData(p.dDesemb) : '')}
+            ${campo('No galpão', p.dGalpao ? fmtData(p.dGalpao) : '')}
+        </div>${p.obs ? `<p style="margin-top:1rem;white-space:pre-wrap;font-size:13px">${impEsc(p.obs)}</p>` : ''}
+        <div style="display:flex;gap:8px;margin-top:1rem;flex-wrap:wrap">
+            <button class="btn-outline" style="padding:7px 12px;font-size:12px" onclick="impFormProc('${
+        p.id}')">Editar dados</button>
+            <a class="btn-outline" style="padding:7px 12px;font-size:12px;text-decoration:none" href="${impEsc(p.url)}" target="_blank">Ver no Notion</a>
+        </div></div></div>`
+        ;
+    }
+
+    // ─── modal genérico ───────────────────────────────────────
+    function impAbrirModal(titulo, html, largo) {
+        document.getElementById('imp-modal-box').style.maxWidth = largo ? '760px' : '520px';
+        document.getElementById('imp-modal-titulo').textContent = titulo;
+        document.getElementById('imp-modal-corpo').innerHTML = html;
+        document.getElementById('imp-modal').classList.add('open');
+    }
+    function impFecharModal() {
+        document.getElementById('imp-modal').classList.remove('open');
+        IMP.form = null;
+    }
+    function impOcupado(btnId, on, txt) {
+        const b = document.getElementById(btnId);
+        if (!b)
+            return;
+        if (on) {
+            b.dataset.txt = b.innerHTML;
+            b.disabled = true;
+            b.innerHTML = txt || 'Salvando...';
+        } else {
+            b.disabled = false;
+            if (b.dataset.txt)
+                b.innerHTML = b.dataset.txt;
+        }
+    }
+    async function impChecar(r) {
+        if (r && r.object === 'error')
+            throw new Error(r.message);
+        return r;
+    }
+    // executa chamadas ao Notion em sequência (o Notion limita ~3 por segundo)
+    async function impSeq(tarefas) {
+        const out = [];
+        for (const t of tarefas)
+            out.push(await t());
+        return out;
+    }
+    const impOpts = (lista, atual, vazio) => (vazio !== undefined ? `<option value="">${vazio}</option>` : '') + lista.map(v => `<option ${v === atual ? 'selected' : ''}>${impEsc(v)}</option>`).join('');
+
+    // ─── upload de arquivos ───────────────────────────────────
+    async function impUpload(file) {
+        if (!file)
+            return null;
+        if (file.size > IMP_MAX_ARQ)
+            throw new Error(`"${file.name}" tem mais de 3 MB. Salve no Google Drive e cole o link.`);
+        const data = await fileToBase64(file);
+        const r = await fetch('/api/notion-upload', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                filename: file.name,
+                contentType: file.type || 'application/octet-stream',
+                data
+            })
+        });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok || !j.id)
+            throw new Error(j.message || 'Falha no envio do arquivo (' + r.status + ')');
+        return {
+            id: j.id,
+            nome: file.name
+        };
+    }
+
+    // ─── formulário: PROCESSO ─────────────────────────────────
+    function impFormProc(id) {
+        const p = id ? IMP.proc.find(x => x.id === id) : {};
+        IMP.form = {
+            tipo: 'proc',
+            id
+        };
+        const inp = (k, lab, v, tipo) => `<div class="fgroup"><label>${lab}</label><input id="impf-${k}" type="${tipo || 'text'}" value="${impEsc(v ?? '')}" ${tipo === 'num' ? 'inputmode="decimal"' : ''}></div>`;
+        const num = v => (v === null || v === undefined ? '' : String(v).replace('.', ','));
+        impAbrirModal(id ? 'Editar processo' : 'Novo processo', `
+            ${inp('nome', 'Nome do processo', p.nome || '', 'text')}
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Importador</label><select id="impf-importador">${
+        impOpts(IMP_IMPORTADORES, p.importador || 'RT444', 'Selecione...')}</select></div>
+                <div class="fgroup"><label>Trading</label><select id="impf-trading">${impOpts(IMP_TRADINGS, p.trading, 'Selecione...')}</select></div>
+            </div>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Etapa</label><select id="impf-etapa">${
+
+        impOpts(IMP_ETAPAS, p.etapa || 'Pedido')}</select></div>
+                ${inp('fornecedor', 'Fornecedor(es)', p.fornecedor)}
+            </div>
+            <div class="fgroup-row">
+                ${
+
+        inp('pi', 'Nº da PI', p.pi)}
+                <div class="fgroup"><label>Incoterm</label><select id="impf-incoterm">${impOpts(['FOB', 'CIF', 'CFR', 'EXW'], p.incoterm || 'FOB')}</select></div>
+            </div>
+            <div class="fgroup-row">
+                ${
+
+        inp('usd', 'Valor da PI (US$)', num(p.usd), 'num')}
+                ${inp('cotEst', 'Cotação estimada na compra (R$)', num(p.cotEst), 'num')}
+            </div>
+            <div class="fgroup-row">
+                ${
+
+        inp('despachante', 'Despachante', p.despachante)}
+                ${inp('procDesp', 'Nº processo despachante', p.procDesp)}
+            </div>
+            <div class="fgroup-row">${
+        inp('bl', 'BL', p.bl)}${inp('conteiner', 'Contêiner', p.conteiner)}</div>
+            <div class="fgroup-row">${inp('dPedido', 'Data do pedido', p.dPedido, 'date')}${inp('etd', 'Embarque (ETD)', p.etd, 'date')}</div>
+            <div class="fgroup-row">${inp('eta', 'Chegada (ETA)', p.eta, 'date')}${inp('dDesemb', 'Desembaraço', p.dDesemb, 'date')}</div>
+            <div class="fgroup-row">${inp('dGalpao', 'Chegou no galpão', p.dGalpao, 'date')}<div class="fgroup"></div></div>
+            <div class="fgroup"><label>Observações</label><textarea id="impf-obs" rows="2">${impEsc(p.obs || '')}</textarea></div>
+            <div class="modal-actions">
+                ${
+        id ? `<button class="btn-modal-secondary" style="color:var(--red)" onclick="impExcluirProc('${id}')">Excluir</button>` : '<span></span>'}
+                <button class="btn-modal-primary" id="impf-btn" onclick="impSalvarProc()">${id ? 'Salvar' : 'Criar processo'}</button>
+            </div>`
+        , true);
+    }
+    async function impSalvarProc() {
+        const nome = impVal('impf-nome');
+        if (!nome)
+            return showToast('Dê um nome ao processo', 'Ex.: RT444 #07 — SKIWAY', 'error');
+        const props = {
+            'Processo': IMPP.title(nome),
+            'Importador': IMPP.sel(impVal('impf-importador')),
+            'Trading': IMPP.sel(impVal('impf-trading')),
+            'Etapa': IMPP.sel(impVal('impf-etapa')),
+            'Fornecedor': IMPP.text(impVal('impf-fornecedor')),
+            'PI': IMPP.text(impVal('impf-pi')),
+            'Incoterm': IMPP.sel(impVal('impf-incoterm')),
+            'Valor USD': IMPP.num(impNumIn('impf-usd')),
+            'Cotação Estimada': IMPP.num(impNumIn('impf-cotEst')),
+            'Despachante': IMPP.text(impVal('impf-despachante')),
+            'Processo Despachante': IMPP.text(impVal('impf-procDesp')),
+            'BL': IMPP.text(impVal('impf-bl')),
+            'Contêiner': IMPP.text(impVal('impf-conteiner')),
+            'Data Pedido': IMPP.date(impVal('impf-dPedido')),
+            'ETD': IMPP.date(impVal('impf-etd')),
+            'ETA': IMPP.date(impVal('impf-eta')),
+            'Data Desembaraço': IMPP.date(impVal('impf-dDesemb')),
+            'Data Galpão': IMPP.date(impVal('impf-dGalpao')),
+            'Observações': IMPP.text(impVal('impf-obs'))
+        };
+        impOcupado('impf-btn', true);
+        try {
+            const editando = !!IMP.form.id;
+            let novoId = IMP.form.id;
+            if (editando)
+                await impChecar(await notionUpdate(IMP.form.id, props));
+            else
+                novoId = (await notionCreate(IMP_DB.proc, props)).id;
+            impFecharModal();
+            showToast(editando ? 'Processo atualizado' : 'Processo criado', nome, 'success');
+            await impIniciar(true);
+            impAbrirProc(novoId, IMP.aberto ? IMP.sub : 'trading');
+        } catch (e) {
+            impOcupado('impf-btn', false);
+            showToast('Erro ao salvar', e.message, 'error');
+        }
+    }
+    async function impMudarEtapa(id, etapa) {
+        try {
+            await impChecar(await notionUpdate(id, {
+                'Etapa': IMPP.sel(etapa)
+            }));
+            const p = IMP.proc.find(x => x.id === id);
+            if (p)
+                p.etapa = etapa;
+            showToast('Etapa atualizada', etapa, 'success');
+            impRender();
+            impRenderDet();
+        } catch (e) {
+            showToast('Erro ao salvar', e.message, 'error');
+        }
+    }
+    async function impUsarFobItens(id, fob) {
+        try {
+            await impChecar(await notionUpdate(id, {
+                'Valor USD': IMPP.num(Math.round(fob * 100) / 100)
+            }));
+            IMP.proc.find(x => x.id === id).usd = Math.round(fob * 100) / 100;
+            impRender();
+            impRenderDet();
+        } catch (e) {
+            showToast('Erro ao salvar', e.message, 'error');
+        }
+    }
+    async function impExcluirProc(id) {
+        const temVinculo = IMP.aloc.some(a => a.proc === id) || IMP.cust.some(c => c.proc === id);
+        if (!confirm(temVinculo ? 'Este processo tem remessas/custos ligados. Excluir mesmo assim? (os custos e itens também vão para a lixeira do Notion)' : 'Excluir este processo?'))
+            return;
+        try {
+            const filhos = [...IMP.cust, ...IMP.itens, ...IMP.docs, ...IMP.aloc].filter(x => x.proc === id).map(x => x.id);
+            await impSeq(filhos.map(fid => () => notionArchive(fid)));
+            await notionArchive(id);
+            impFecharModal();
+            impFecharDet();
+            showToast('Processo excluído', 'Dá para recuperar na lixeira do Notion', 'success');
+            await impIniciar(true);
+        } catch (e) {
+            showToast('Erro ao excluir', e.message, 'error');
+        }
+    }
+
+    // ─── formulário: REMESSA (+ alocações) ────────────────────
+    function impFormRemessa(id, procId) {
+        if (id === 'undefined')
+            return;
+        const r = id ? IMP.rem.find(x => x.id === id) : {
+            data: impHoje(),
+            trading: procId?IMP.proc.find(p => p.id === procId)?.trading : ''
+        };
+        const als = id ? IMP.aloc.filter(a => a.rem === id) : (procId ? [{
+            proc: procId,
+            usd: impCalc(IMP.proc.find(p => p.id === procId)).usdAberto || ''
+        }] : [{
+            proc: '',
+            usd: ''
+        }]);
+        IMP.form = {
+            tipo: 'rem',
+            id,
+            alocOrig: id ? IMP.aloc.filter(a => a.rem === id).map(a => a.id) : []
+        };
+        const num = v => (v === null || v === undefined || v === '' ? '' : String(Math.round(v * 100) / 100).replace('.', ','));
+        impAbrirModal(id ? 'Remessa à trading' : 'Nova remessa à trading', `
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Trading</label><select id="impr-trading" onchange="impRemCalc()">${
+        impOpts(IMP_TRADINGS, r.trading, 'Selecione...')}</select></div>
+                <div class="fgroup"><label>Data</label><input type="date" id="impr-data" value="${impEsc(r.data || '')}"></div>
+            </div>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Valor enviado (US$)</label><input id="impr-usd" inputmode="decimal" value="${
+
+        num(r.usd)}" oninput="impRemCalc()"></div>
+                <div class="fgroup"><label>Total que saiu da conta (R$)</label><input id="impr-rs" inputmode="decimal" value="${num(r.rs)}" oninput="impRemCalc()" placeholder="já com IOF e tarifas"></div>
+            </div>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>IOF (R$) — opcional</label><input id="impr-iof" inputmode="decimal" value="${
+
+        num(r.iof)}"></div>
+                <div class="fgroup"><label>Tarifas (R$) — opcional</label><input id="impr-tarifas" inputmode="decimal" value="${num(r.tarifas)}"></div>
+            </div>
+            <div id="impr-vet" class="imp-vet"></div>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Empresa que pagou</label><input id="impr-empresa" list="imp-lista-empresas" value="${
+
+
+        impEsc(r.empresa || (procId&&IMP.proc.find(p => p.id === procId)?.importador) || 'RT444')}"></div>
+                <div class="fgroup"><label>Conta de onde saiu</label><input id="impr-conta" list="imp-lista-bancos" value="${impEsc(r.conta || '')}"></div>
+            </div>
+            <div class="fgroup"><label>Para quais processos foi este dinheiro? (US$)</label>
+                <div id="impr-alocs">${
+
+        als.map(a => impLinhaAloc(a)).join('')}</div>
+                <button class="imp-mini-btn" style="margin-top:6px" onclick="document.getElementById('impr-alocs').insertAdjacentHTML('beforeend', impLinhaAloc({proc:'',usd:''}));impRemCalc()">+ dividir com outro processo</button>
+                <div id="impr-sobra" style="font-size:12px;margin-top:6px"></div>
+            </div>
+            <div class="fgroup"><label>Comprovante / contrato de câmbio ${
+
+
+
+        r.comprov?.length ? `(já tem ${r.comprov.length} anexo — enviar outro substitui)` : ''}</label><input type="file" id="impr-arq" accept=".pdf,image/*"></div>
+            <div class="fgroup"><label>Observações</label><input id="impr-obs" value="${impEsc(r.obs || '')}"></div>
+            ${!id ? `<label class="av-radio" style="margin-bottom:1rem"><input type="checkbox" id="impr-fin" checked> Lançar também no Contas a Pagar do financeiro como pago (categoria Importação)</label>` : (r.contaFin ? '<p style="font-size:12px;color:var(--text3)">Lançada no Contas a Pagar. Alterar valor/data aqui também atualiza lá.</p>' : '')}
+            <div class="modal-actions">
+                ${
+        id ? `<button class="btn-modal-secondary" style="color:var(--red)" onclick="impExcluirRem('${id}')">Excluir</button>` : '<span></span>'}
+                <button class="btn-modal-primary" id="impr-btn" onclick="impSalvarRem()">${id ? 'Salvar' : 'Lançar remessa'}</button>
+            </div>`
+        , true);
+        impRemCalc();
+    }
+    function impLinhaAloc(a) {
+        const procs = IMP.proc.slice().sort((x, y) => (impAberto(y) - impAberto(x)) || x.nome.localeCompare(y.nome));
+        const opts = '<option value="">Escolha o processo...</option>' + procs.map(p => `<option value="${p.id}" ${p.id === a.proc ? 'selected' : ''}>${impEsc(p.nome)}${impAberto(p) ? '' : ' (encerrado)'}</option>`).join('');
+        const v = a.usd === '' || a.usd === null || a.usd === undefined ? '' : String(Math.round(a.usd * 100) / 100).replace('.', ',');
+        return `<div class="imp-aloc" ${a.id ? `data-id="${a.id}"` : ''}><select class="impr-al-proc" onchange="impRemCalc()">${opts}</select><input class="impr-al-usd" inputmode="decimal" placeholder="US$" value="${v}" oninput="impRemCalc()"><button class="imp-mini-btn" onclick="this.parentElement.remove();impRemCalc()">×</button></div>`;
+    }
+    function impRemCalc() {
+        const usd = impNumIn('impr-usd') || 0;
+        const rs = impNumIn('impr-rs') || 0;
+        const vet = usd && rs ? rs / usd : 0;
+        const el = document.getElementById('impr-vet');
+        if (el)
+            el.innerHTML = vet ? `Câmbio efetivo: <b>${impCotFmt(vet)}</b> por dólar${IMP.cot ? ` · comercial hoje ${impCotFmt(IMP.cot)} (${((vet / IMP.cot - 1) * 100).toFixed(2).replace('.', ',')}% acima)` : ''}` : 'Informe US$ e R$ para ver o câmbio efetivo.';
+        const alocado = impSoma([...document.querySelectorAll('.impr-al-usd')].map(i => impNumBR(i.value) || 0));
+        const sobra = usd - alocado;
+        const s = document.getElementById('impr-sobra');
+        if (s)
+            s.innerHTML = !usd ? '' : Math.abs(sobra) < 0.01 ? '<span style="color:var(--green)">✓ Remessa inteira alocada</span>' : sobra > 0 ? `<span style="color:var(--yellow)">Sobram ${impUSD(sobra)} sem processo — ficam como crédito na trading</span>` : `<span style="color:var(--red)">Alocado ${impUSD(-sobra)} a mais do que o enviado</span>`;
+    }
+    async function impSalvarRem() {
+        const trading = impVal('impr-trading');
+        const usd = impNumIn('impr-usd');
+        const rs = impNumIn('impr-rs');
+        const data = impVal('impr-data');
+        if (!trading || !usd || !rs || !data)
+            return showToast('Preencha trading, data, US$ e R$', '', 'error');
+        const linhas = [...document.querySelectorAll('#impr-alocs .imp-aloc')].map(d => ({
+            id: d.dataset.id || null,
+            proc: d.querySelector('.impr-al-proc').value,
+            usd: impNumBR(d.querySelector('.impr-al-usd').value) || 0
+        })).filter(l => l.proc && l.usd);
+        const arq = document.getElementById('impr-arq').files[0];
+        const lancarFin=document.getElementById('impr-fin')?.checked;
+        const empresa = impVal('impr-empresa');
+        const conta = impVal('impr-conta');
+        impOcupado('impr-btn', true);
+        try {
+            const up = arq ? await impUpload(arq) : null;
+            const nomesProc = linhas.map(l=>IMP.proc.find(p => p.id === l.proc)?.nome).filter(Boolean).join(' + ');
+            const desc = `${trading} ${fmtData(data)} — ${impUSD(usd)}${nomesProc ? ' — ' + nomesProc : ''}`;
+            const props = {
+                'Descrição': IMPP.title(desc),
+                'Trading': IMPP.sel(trading),
+                'Data': IMPP.date(data),
+                'Valor USD': IMPP.num(usd),
+                'Valor R$': IMPP.num(rs),
+                'IOF R$': IMPP.num(impNumIn('impr-iof')),
+                'Tarifas R$': IMPP.num(impNumIn('impr-tarifas')),
+                'Empresa Pagadora': IMPP.text(empresa),
+                'Conta': IMPP.text(conta),
+                'Observações': IMPP.text(impVal('impr-obs'))
+            };
+            if (up)
+                props['Comprovante'] = IMPP.file(up.id, up.nome);
+            let remId = IMP.form.id;
+            const remAnt = remId ? IMP.rem.find(x => x.id === remId) : null;
+            if (remId)
+                await impChecar(await notionUpdate(remId, props));
+            else
+                remId = (await notionCreate(IMP_DB.rem, props)).id;
+
+            // alocações: atualiza, cria e remove
+            const tarefas = [];
+            linhas.forEach(l => {
+                const pAl = {
+                    'Descrição': IMPP.title(`${trading} ${fmtData(data)} → ${IMP.proc.find(p => p.id === l.proc)?.nome || ''}`),
+                    'Remessa': IMPP.rel(remId),
+                    'Processo': IMPP.rel(l.proc),
+                    'Valor USD': IMPP.num(l.usd)
+                };
+                tarefas.push(l.id ? async () => impChecar(await notionUpdate(l.id, pAl)) : () => notionCreate(IMP_DB.aloc, pAl));
+            });
+            const manter = new Set(linhas.map(l => l.id).filter(Boolean));
+            (IMP.form.alocOrig || []).filter(x => !manter.has(x)).forEach(x => tarefas.push(() => notionArchive(x)));
+
+            // financeiro
+            if (!IMP.form.id && lancarFin) {
+                tarefas.push(async () => {
+                    const pf = {
+                        'Descrição': IMPP.title(`Câmbio ${trading} — ${impUSD(usd)}${nomesProc ? ' — ' + nomesProc : ''}`),
+                        'Empresa': IMPP.text(empresa),
+                        'Valor': IMPP.num(rs),
+                        'Vencimento': IMPP.date(data),
+                        'Data de Pagamento': IMPP.date(data),
+                        'Status': IMPP.sel('Pago'),
+                        'Categoria': IMPP.sel('Importação'),
+                        'Cedente': IMPP.text(trading),
+                        'Observações': IMPP.text(`Remessa à trading lançada pela página Importações. Câmbio efetivo ${impCotFmt(rs / usd)}.`)
+                    };
+                    if (conta)
+                        pf['Conta Pagamento'] = IMPP.sel(conta);
+                    const cf = await notionCreate(CONFIG.dbContas, pf);
+                    await notionUpdate(remId, {
+                        'Conta Financeiro': IMPP.text(cf.id)
+                    });
+                });
+            } else if(remAnt?.contaFin) {
+                tarefas.push(() => notionUpdate(remAnt.contaFin, {
+                    'Valor': IMPP.num(rs),
+                    'Vencimento': IMPP.date(data),
+                    'Data de Pagamento': IMPP.date(data)
+                }));
+            }
+            await impSeq(tarefas);
+            impFecharModal();
+            showToast('Remessa salva', `${impUSD(usd)} · câmbio ${impCotFmt(rs / usd)}`, 'success');
+            await impIniciar(true);
+            if (typeof carregarDados === 'function' && lancarFin)
+                carregarDados();
+        } catch (e) {
+            impOcupado('impr-btn', false);
+            showToast('Erro ao salvar remessa', e.message, 'error');
+        }
+    }
+    async function impExcluirRem(id) {
+        if (!confirm('Excluir esta remessa e as alocações dela?'))
+            return;
+        try {
+            const r = IMP.rem.find(x => x.id === id);
+            await impSeq(IMP.aloc.filter(a => a.rem === id).map(a => () => notionArchive(a.id)));
+            await notionArchive(id);
+            if (r?.contaFin && confirm('Excluir também o lançamento dela no Contas a Pagar?'))
+                await notionArchive(r.contaFin);
+            impFecharModal();
+            showToast('Remessa excluída', '', 'success');
+            await impIniciar(true);
+        } catch (e) {
+            showToast('Erro ao excluir', e.message, 'error');
+        }
+    }
+
+    // ─── formulário: CUSTO ────────────────────────────────────
+    function impFormCusto(id, procId) {
+        const c = id ? IMP.cust.find(x => x.id === id) : {
+            proc: procId,
+            status: 'Pendente',
+            cat: 'Outros'
+        };
+        IMP.form = {
+            tipo: 'cust',
+            id,
+            proc: c.proc
+        };
+        const num = v => (v === null || v === undefined ? '' : String(v).replace('.', ','));
+        impAbrirModal(id ? 'Editar custo' : 'Novo custo', `
+            <div class="fgroup"><label>Descrição</label><input id="impc-desc" value="${impEsc(c.desc || '')}" placeholder="Ex.: Frete rodoviário Itajaí → Goiânia"></div>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Categoria</label><select id="impc-cat">${
+        impOpts(IMP_CATS, c.cat)}</select></div>
+                <div class="fgroup"><label>Vencimento</label><input type="date" id="impc-venc" value="${impEsc(c.venc || '')}"></div>
+            </div>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Previsto (R$)</label><input id="impc-prev" inputmode="decimal" value="${
+
+        num(c.prev)}"></div>
+                <div class="fgroup"><label>Real (R$) — prestação de contas</label><input id="impc-real" inputmode="decimal" value="${num(c.real)}"></div>
+            </div>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Status</label><select id="impc-status">${
+
+        impOpts(['Pendente', 'Pago'], c.status)}</select></div>
+                <div class="fgroup"><label>Pago em</label><input type="date" id="impc-pago" value="${impEsc(c.pagoEm || '')}"></div>
+            </div>
+            <div class="fgroup"><label>Comprovante ${
+
+        c.comprov?.length ? '(enviar outro substitui o atual)' : ''}</label><input type="file" id="impc-arq" accept=".pdf,image/*"></div>
+            <div class="fgroup"><label>Observações</label><input id="impc-obs" value="${impEsc(c.obs || '')}"></div>
+            ${!id ? '<label class="av-radio" style="margin-bottom:1rem"><input type="checkbox" id="impc-fin" checked> Lançar também no Contas a Pagar (categoria Importação)</label>' : (c.contaFin ? '<p style="font-size:12px;color:var(--text3)">Ligado a um lançamento do Contas a Pagar; marcar como pago aqui também marca lá.</p>' : '')}
+            <div class="modal-actions">
+                ${
+        id ? `<button class="btn-modal-secondary" style="color:var(--red)" onclick="impExcluirCusto('${id}')">Excluir</button>` : '<span></span>'}
+                <button class="btn-modal-primary" id="impc-btn" onclick="impSalvarCusto()">Salvar</button>
+            </div>`
+
+        );
+    }
+    async function impSalvarCusto() {
+        const desc = impVal('impc-desc');
+        const prev = impNumIn('impc-prev');
+        const real = impNumIn('impc-real');
+        if (!desc || (prev === null && real === null))
+            return showToast('Preencha descrição e valor', '', 'error');
+        const status = impVal('impc-status');
+        const pagoEm = status === 'Pago' ? (impVal('impc-pago') || impHoje()) : '';
+        const venc = impVal('impc-venc');
+        const arq = document.getElementById('impc-arq').files[0];
+        impOcupado('impc-btn', true);
+        try {
+            const up = arq ? await impUpload(arq) : null;
+            const props = {
+                'Descrição': IMPP.title(desc),
+                'Processo': IMPP.rel(IMP.form.proc),
+                'Categoria': IMPP.sel(impVal('impc-cat')),
+                'Previsto R$': IMPP.num(prev),
+                'Real R$': IMPP.num(real),
+                'Vencimento': IMPP.date(venc),
+                'Status': IMPP.sel(status),
+                'Pago em': IMPP.date(pagoEm),
+                'Observações': IMPP.text(impVal('impc-obs'))
+            };
+            if (up)
+                props['Comprovante'] = IMPP.file(up.id, up.nome);
+            const ant = IMP.form.id ? IMP.cust.find(x => x.id === IMP.form.id) : null;
+            let cid = IMP.form.id;
+            if (cid)
+                await impChecar(await notionUpdate(cid, props));
+            else
+                cid = (await notionCreate(IMP_DB.cust, props)).id;
+            const valor = real ?? prev;
+            const p = IMP.proc.find(x => x.id === IMP.form.proc);
+            if (!IMP.form.id&&document.getElementById('impc-fin')?.checked) {
+                const cf = await notionCreate(CONFIG.dbContas, {
+                    'Descrição': IMPP.title(`${p?.nome || 'Importação'} — ${desc}`),
+                    'Empresa': IMPP.text(p?.importador || ''),
+                    'Valor': IMPP.num(valor),
+                    'Vencimento': IMPP.date(venc || impHoje()),
+                    'Status': IMPP.sel(status === 'Pago' ? 'Pago' : 'Pendente'),
+                    'Categoria': IMPP.sel('Importação'),
+                    'Data de Pagamento': IMPP.date(pagoEm),
+                    'Cedente': IMPP.text(p?.despachante || ''),
+                    'Observações': IMPP.text('Lançado pela página Importações')
+                });
+                await notionUpdate(cid, {
+                    'Conta Financeiro': IMPP.text(cf.id)
+                });
+            } else if(ant?.contaFin) {
+                const irmaos = IMP.cust.filter(x => x.contaFin === ant.contaFin);
+                const pf = {
+                    'Status': IMPP.sel(status === 'Pago' ? 'Pago' : 'Pendente'),
+                    'Data de Pagamento': IMPP.date(pagoEm)
+                };
+                if (irmaos.length === 1)
+                    pf['Valor'] = IMPP.num(valor);
+                await notionUpdate(ant.contaFin, pf);
+            }
+            impFecharModal();
+            showToast('Custo salvo', `${desc} — ${impBRL(valor)}`, 'success');
+            await impIniciar(true);
+        } catch (e) {
+            impOcupado('impc-btn', false);
+            showToast('Erro ao salvar custo', e.message, 'error');
+        }
+    }
+    async function impExcluirCusto(id) {
+        if (!confirm('Excluir este custo?'))
+            return;
+        try {
+            await notionArchive(id);
+            impFecharModal();
+            await impIniciar(true);
+        } catch (e) {
+            showToast('Erro ao excluir', e.message, 'error');
+        }
+    }
+
+    // ─── registrar pagamento de vários custos ─────────────────
+    function impFormPagar(procId) {
+        const pend = IMP.cust.filter(c => c.proc === procId && c.status !== 'Pago');
+        IMP.form = {
+            tipo: 'pagar',
+            proc: procId
+        };
+        impAbrirModal('Registrar pagamento', `
+            <p>Marque o que foi pago. O numerário costuma ser um depósito só para o despachante; o comprovante fica salvo nos documentos do processo.</p>
+            <div class="imp-check-lista">${
+        pend.map(c => `<label class="av-radio"><input type="checkbox" class="impp-c" value="${c.id}" data-v="${impValCusto(c)}" checked onchange="impPagarTotal()"> ${impEsc(c.desc)} <b style="margin-left:auto">${impBRL(impValCusto(c))}</b></label>`).join('')}</div>
+            <div id="impp-total" style="font-weight:700;margin:8px 0 12px"></div>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Data do pagamento</label><input type="date" id="impp-data" value="${
+
+        impHoje()}"></div>
+                <div class="fgroup"><label>Comprovante</label><input type="file" id="impp-arq" accept=".pdf,image/*"></div>
+            </div>
+            <div class="modal-actions"><span></span><button class="btn-modal-primary" id="impp-btn" onclick="impSalvarPagar()">Marcar como pago</button></div>`
+
+
+        );
+        impPagarTotal();
+    }
+    function impPagarTotal() {
+        const t = impSoma([...document.querySelectorAll('.impp-c:checked')].map(i => Number(i.dataset.v)));
+        document.getElementById('impp-total').textContent = 'Total: ' + impBRL(t);
+    }
+    async function impSalvarPagar() {
+        const ids = [...document.querySelectorAll('.impp-c:checked')].map(i => i.value);
+        if (!ids.length)
+            return showToast('Marque pelo menos um custo', '', 'error');
+        const data = impVal('impp-data') || impHoje();
+        const arq = document.getElementById('impp-arq').files[0];
+        impOcupado('impp-btn', true);
+        try {
+            const up = arq ? await impUpload(arq) : null;
+            const tarefas = ids.map(id => async () => impChecar(await notionUpdate(id, {
+                'Status': IMPP.sel('Pago'),
+                'Pago em': IMPP.date(data)
+            })));
+            const contas = [...new Set(IMP.cust.filter(c => ids.includes(c.id) && c.contaFin).map(c => c.contaFin))];
+            contas.forEach(cf => {
+                // só marca a conta como paga se todos os custos ligados a ela foram pagos
+                const ligados = IMP.cust.filter(c => c.contaFin === cf);
+                if (ligados.every(c => ids.includes(c.id) || c.status === 'Pago'))
+                    tarefas.push(() => notionUpdate(cf, {
+                        'Status': IMPP.sel('Pago'),
+                        'Data de Pagamento': IMPP.date(data)
+                    }));
+            });
+            if (up) {
+                const p = IMP.proc.find(x => x.id === IMP.form.proc);
+                tarefas.push(() => notionCreate(IMP_DB.docs, {
+                    'Nome': IMPP.title(`Comprovante pagamento ${fmtData(data)} — ${p?.nome || ''}`),
+                    'Processo': IMPP.rel(IMP.form.proc),
+                    'Tipo': IMPP.sel('Comprovante'),
+                    'Arquivo': IMPP.file(up.id, up.nome),
+                    'Data': IMPP.date(data)
+                }));
+            }
+            await impSeq(tarefas);
+            impFecharModal();
+            showToast('Pagamento registrado', `${ids.length} custo${ids.length > 1 ? 's' : ''}`, 'success');
+            await impIniciar(true);
+            if (contas.length && typeof carregarDados === 'function')
+                carregarDados();
+        } catch (e) {
+            impOcupado('impp-btn', false);
+            showToast('Erro ao registrar', e.message, 'error');
+        }
+    }
+
+    // ─── numerário com IA ─────────────────────────────────────
+    function impNumerarioIA(procId) {
+        IMP.form = {
+            tipo: 'num',
+            proc: procId,
+            linhas: [],
+            arquivo: null
+        };
+        impAbrirModal('Ler numerário com IA', `
+            <p>Envie o PDF do numerário do despachante. A IA lê cada linha (impostos, BL, armazenagem, honorários) e você confere antes de salvar.</p>
+            <div class="fgroup"><input type="file" id="impn-arq" accept=".pdf,image/*" onchange="impNumLer(this.files[0])"></div>
+            <div id="impn-res"></div>`
+
+
+        , true);
+    }
+    async function impNumLer(file) {
+        if (!file)
+            return;
+        IMP.form.arquivo = file;
+        const res = document.getElementById('impn-res');
+        res.innerHTML = '<div class="ai-reading" style="display:block"><div class="ai-spinner"></div><div class="ai-reading-text">Lendo o numerário...</div></div>';
+        try {
+            const base64 = await fileToBase64(file);
+            const isPdf = file.type === 'application/pdf';
+            const instr = `Este é um pedido de numerário de importação de um despachante aduaneiro brasileiro. Extraia todas as linhas de custo a serem pagas. Para cada linha, classifique a categoria em exatamente uma destas: ${IMP_CATS.join(' | ')}. Use "Liberação BL / Frete Internacional" para liberação de BL, frete internacional e taxas do agente de carga; "Despachante" para honorários, SDA e expediente; "Inmetro / LI" para taxas de licença/anuência. Responda SOMENTE em JSON: {"processo":"número do processo do despachante","despachante":"nome do despachante","emissao":"YYYY-MM-DD","total":0,"itens":[{"descricao":"","categoria":"","valor":0,"data":"YYYY-MM-DD"}]}. Valores como número com ponto decimal.`;
+            const content = [isPdf ? {
+                type: 'document',
+                source: {
+                    type: 'base64',
+                    media_type: 'application/pdf',
+                    data: base64
+                }
+            } : {
+                type: 'image',
+                source: {
+                    type: 'base64',
+                    media_type: file.type,
+                    data: base64
+                }
+            }, {
+                type: 'text',
+                text: instr
+            }];
+            const r = await fetch('/api/anthropic', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    model: 'claude-sonnet-4-20250514',
+                    max_tokens: 3000,
+                    messages: [{
+                        role: 'user',
+                        content
+                    }]
+                })
+            });
+            if (!r.ok)
+                throw new Error('Erro da IA: ' + r.status);
+            const data = await r.json();
+            const txt = (data.content?.[0]?.text || '{}').replace(/```json|```/g, '').trim();
+            const j = JSON.parse(txt.slice(txt.indexOf('{'), txt.lastIndexOf('}') + 1));
+            IMP.form.linhas = (j.itens || []).map(i => ({
+                desc: i.descricao,
+                cat: IMP_CATS.includes(i.categoria) ? i.categoria : 'Outros',
+                valor: Number(i.valor) || 0
+            }));
+            IMP.form.meta = j;
+            impNumMostrar();
+        } catch (e) {
+            res.innerHTML = `<div class="dev-alerta">Não consegui ler: ${impEsc(e.message)}. Lance os custos manualmente com "+ Custo".</div>`;
+        }
+    }
+    function impNumMostrar() {
+        const f = IMP.form;
+        const soma = impSoma(f.linhas.map(l => l.valor));
+        const conf = f.meta?.total ? Math.abs(soma - f.meta.total) < 0.05 : null;
+        document.getElementById('impn-res').innerHTML = `
+            <div class="imp-num-linhas">${f.linhas.map((l, i) => `<div class="imp-aloc">
+                <input value="${impEsc(l.desc)}" onchange="IMP.form.linhas[${i}].desc=this.value">
+                <select onchange="IMP.form.linhas[${i}].cat=this.value">${impOpts(IMP_CATS, l.cat)}</select>
+                <input inputmode="decimal" style="max-width:120px;text-align:right" value="${String(l.valor).replace('.', ',')}" onchange="IMP.form.linhas[${i}].valor=impNumBR(this.value)||0;impNumMostrar()">
+                <button class="imp-mini-btn" onclick="IMP.form.linhas.splice(${i},1);impNumMostrar()">×</button></div>`).join('')}</div>
+            <div style="margin:8px 0;font-weight:700">Soma: ${impBRL(soma)} ${conf === null ? '' : conf ? '<span style="color:var(--green)">✓ bate com o total do numerário</span>' : `<span style="color:var(--red)">≠ total do numerário ${impBRL(f.meta.total)}</span>`}</div>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Vencimento (depósito do numerário)</label><input type="date" id="impn-venc" value="${
+        impEsc(f.meta?.emissao || impHoje())}"></div>
+                <div class="fgroup"><label>Nº do processo no despachante</label><input id="impn-proc" value="${impEsc(f.meta?.processo || '')}"></div>
+            </div>
+            <label class="av-radio"><input type="checkbox" id="impn-fin" checked> Lançar 1 conta no Contas a Pagar com o total (${
+        impBRL(soma)})</label>
+            <label class="av-radio" style="margin-bottom:1rem"><input type="checkbox" id="impn-doc" checked> Guardar o PDF nos documentos do processo</label>
+            <div class="modal-actions"><span></span><button class="btn-modal-primary" id="impn-btn" onclick="impNumSalvar()">Salvar ${
+        f.linhas.length} custos</button></div>`;
+    }
+    async function impNumSalvar() {
+        const f = IMP.form;
+        const venc = impVal('impn-venc') || impHoje();
+        const p = IMP.proc.find(x => x.id === f.proc);
+        const numProc = impVal('impn-proc');
+        const soma = impSoma(f.linhas.map(l => l.valor));
+        impOcupado('impn-btn', true, 'Salvando...');
+        try {
+            let contaFin = '';
+            if (document.getElementById('impn-fin').checked) {
+                const cf = await notionCreate(CONFIG.dbContas, {
+                    'Descrição': IMPP.title(`Numerário ${numProc || ''} — ${p?.nome || ''}`.trim()),
+                    'Empresa': IMPP.text(p?.importador || ''),
+                    'Valor': IMPP.num(Math.round(soma * 100) / 100),
+                    'Vencimento': IMPP.date(venc),
+                    'Status': IMPP.sel('Pendente'),
+                    'Categoria': IMPP.sel('Importação'),
+                    'Cedente': IMPP.text(f.meta?.despachante||p?.despachante || ''),
+                    'Observações': IMPP.text('Numerário de importação lançado pela página Importações (detalhado nos Custos Brasil do processo)')
+                });
+                contaFin = cf.id;
+            }
+            const tarefas = f.linhas.map(l => () => notionCreate(IMP_DB.cust, {
+                'Descrição': IMPP.title(l.desc),
+                'Processo': IMPP.rel(f.proc),
+                'Categoria': IMPP.sel(l.cat),
+                'Previsto R$': IMPP.num(l.valor),
+                'Vencimento': IMPP.date(venc),
+                'Status': IMPP.sel('Pendente'),
+                'Conta Financeiro': IMPP.text(contaFin),
+                'Observações': IMPP.text(`Numerário ${numProc}`)
+            }));
+            if (document.getElementById('impn-doc').checked && f.arquivo) {
+                tarefas.push(async () => {
+                    const up = await impUpload(f.arquivo);
+                    await notionCreate(IMP_DB.docs, {
+                        'Nome': IMPP.title(`Numerário ${numProc}`),
+                        'Processo': IMPP.rel(f.proc),
+                        'Tipo': IMPP.sel('Numerário'),
+                        'Arquivo': IMPP.file(up.id, up.nome),
+                        'Data': IMPP.date(venc)
+                    });
+                });
+            }
+            if (numProc && p && !p.procDesp)
+                tarefas.push(() => notionUpdate(p.id, {
+                    'Processo Despachante': IMPP.text(numProc),
+                    'Despachante': IMPP.text(f.meta?.despachante || p.despachante || '')
+                }));
+            await impSeq(tarefas);
+            impFecharModal();
+            showToast('Numerário lançado', `${f.linhas.length} custos — ${impBRL(soma)}`, 'success');
+            await impIniciar(true);
+            if (contaFin && typeof carregarDados === 'function')
+                carregarDados();
+        } catch (e) {
+            impOcupado('impn-btn', false);
+            showToast('Erro ao salvar', e.message, 'error');
+        }
+    }
+
+    // ─── formulário: ITEM ─────────────────────────────────────
+    function impFormItem(id, procId) {
+        const i = id ? IMP.itens.find(x => x.id === id) : {
+            proc: procId
+        };
+        IMP.form = {
+            tipo: 'item',
+            id,
+            proc: i.proc
+        };
+        const num = v => (v === null || v === undefined ? '' : String(v).replace('.', ','));
+        impAbrirModal(id ? 'Editar item' : 'Novo item', `
+            <div class="fgroup-row">
+                <div class="fgroup"><label>SKU</label><input id="impi-sku" value="${
+        impEsc(i.sku || '')}"></div>
+                <div class="fgroup"><label>NCM</label><input id="impi-ncm" value="${impEsc(i.ncm || '')}"></div>
+            </div>
+            <div class="fgroup"><label>Descrição</label><input id="impi-desc" value="${
+        impEsc(i.desc || '')}"></div>
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Quantidade (unidades)</label><input id="impi-qtd" inputmode="decimal" value="${
+        num(i.qtd)}"></div>
+                <div class="fgroup"><label>FOB unitário (US$)</label><input id="impi-fob" inputmode="decimal" value="${num(i.fob)}"></div>
+            </div>
+            <div class="fgroup"><label>Volume total da linha (CBM) — opcional</label><input id="impi-cbm" inputmode="decimal" value="${
+        num(i.cbm)}"></div>
+            <div class="modal-actions">
+                ${
+        id ? `<button class="btn-modal-secondary" style="color:var(--red)" onclick="impExcluirItem('${id}')">Excluir</button>` : '<span></span>'}
+                <button class="btn-modal-primary" id="impi-btn" onclick="impSalvarItem()">Salvar</button>
+            </div>`
+
+        );
+    }
+    async function impSalvarItem() {
+        const sku = impVal('impi-sku');
+        if (!sku || !impNumIn('impi-qtd'))
+            return showToast('Preencha SKU e quantidade', '', 'error');
+        const props = {
+            'SKU': IMPP.title(sku),
+            'Processo': IMPP.rel(IMP.form.proc),
+            'Descrição': IMPP.text(impVal('impi-desc')),
+            'NCM': IMPP.text(impVal('impi-ncm')),
+            'Quantidade': IMPP.num(impNumIn('impi-qtd')),
+            'FOB Unit USD': IMPP.num(impNumIn('impi-fob')),
+            'CBM': IMPP.num(impNumIn('impi-cbm'))
+        };
+        impOcupado('impi-btn', true);
+        try {
+            if (IMP.form.id)
+                await impChecar(await notionUpdate(IMP.form.id, props));
+            else
+                await notionCreate(IMP_DB.itens, props);
+            impFecharModal();
+            await impIniciar(true);
+        } catch (e) {
+            impOcupado('impi-btn', false);
+            showToast('Erro ao salvar item', e.message, 'error');
+        }
+    }
+    async function impExcluirItem(id) {
+        if (!confirm('Excluir este item?'))
+            return;
+        await notionArchive(id);
+        impFecharModal();
+        await impIniciar(true);
+    }
+
+    // ─── importar packing list (Excel) ────────────────────────
+    const IMP_PL_CAMPOS = [
+    ['sku', 'SKU / código', /sku|item no|item n|model|modelo|c[oó]d|art(icle)?\.? ?no|ref/i],
+    ['desc', 'Descrição', /desc|name|nome|product|produto|goods/i],
+    ['ncm', 'NCM / HS', /ncm|hs ?code|h\.s/i],
+    ['qtd', 'Quantidade (unidades)', /q'?ty|quant|pcs|pieces|unidades|total pcs/i],
+    ['fob', 'Preço unitário (US$)', /unit ?price|pre[cç]o un|price|fob|usd|valor un/i],
+    ['cbm', 'Volume (CBM)', /cbm|m3|m³|volume|meas/i]
+    ];
+    async function impLerPackingList(file, procId) {
+        if (!file)
+            return;
+        try {
+            let linhas;
+            if (/\.csv$/i.test(file.name)) {
+                const txt = (await file.text()).replace(/^\uFEFF/, '');
+                const amostra = txt.split(/\r?\n/).slice(0, 15).join('\n');
+                const delim = [';', '\t', ','].sort((a, b) => amostra.split(b).length - amostra.split(a).length)[0];
+                linhas = txt.split(/\r?\n/).map(l => l.split(delim).map(c => c.replace(/^"|"$/g, '').trim()));
+            }
+            else {
+                await carregarSheetJS();
+                const wb = XLSX.read(await file.arrayBuffer(), {
+                    type: 'array'
+                });
+                linhas = XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], {
+                    header: 1,
+                    raw: true,
+                    defval: ''
+                });
+            }
+            linhas = linhas.filter(l => l.some(c => String(c).trim() !== ''));
+            // linha de cabeçalho: a primeira (entre as 20 primeiras) que casa com 3+ campos
+            let hi = 0,
+                melhor = 0;
+            linhas.slice(0, 20).forEach((l, idx) => {
+                const n = IMP_PL_CAMPOS.filter(([, , re]) => l.some(c => re.test(String(c)))).length;
+                if (n > melhor) {
+                    melhor = n;
+                    hi = idx;
+                }
+            });
+            const cab = linhas[hi].map(c => String(c).trim());
+            const mapa = {};
+            IMP_PL_CAMPOS.forEach(([k, , re]) => {
+                const i = cab.findIndex((c, ci) => re.test(c) && !Object.values(mapa).includes(ci));
+                mapa[k] = i;
+            });
+            IMP.form = {
+                tipo: 'pl',
+                proc: procId,
+                cab,
+                dados: linhas.slice(hi + 1),
+                mapa
+            };
+            impPlMostrar();
+        } catch (e) {
+            showToast('Não consegui ler a planilha', e.message, 'error');
+        }
+    }
+    function impPlLinhas() {
+        const f = IMP.form;
+        const g = (l, k) => (f.mapa[k] >= 0 ? l[f.mapa[k]] : '');
+        return f.dados.map(l => ({
+            sku: String(g(l, 'sku')).trim(),
+            desc: String(g(l, 'desc')).trim(),
+            ncm: String(g(l, 'ncm')).trim(),
+            qtd: impNumBR(g(l, 'qtd')),
+            fob: impNumBR(g(l, 'fob')),
+            cbm: impNumBR(g(l, 'cbm'))
+        }))
+        .filter(r => (r.sku || r.desc) && r.qtd && !/total/i.test(r.sku + ' ' + r.desc));
+    }
+    function impPlMostrar() {
+        const f = IMP.form;
+        const sel = k => `<select onchange="IMP.form.mapa['${k}']=Number(this.value);impPlMostrar()"><option value="-1">— não tem —</option>${f.cab.map((c, i) => `<option value="${i}" ${f.mapa[k] === i ? 'selected' : ''}>${impEsc(c || 'coluna ' + (i + 1))}</option>`).join('')}</select>`;
+        const rows = impPlLinhas();
+        impAbrirModal('Importar packing list', `
+            <p>Confira qual coluna da planilha corresponde a cada campo.</p>
+            <div class="imp-pl-mapa">${
+        IMP_PL_CAMPOS.map(([k, lab]) => `<div class="fgroup"><label>${lab}</label>${sel(k)}</div>`).join('')}</div>
+            <div style="overflow-x:auto;margin:1rem 0"><table class="data-table"><thead><tr><th>SKU</th><th>Descrição</th><th>NCM</th><th style="text-align:right">Qtd</th><th style="text-align:right">US$ un.</th><th style="text-align:right">CBM</th></tr></thead>
+            <tbody>${
+        rows.slice(0, 30).map(r => `<tr><td>${impEsc(r.sku)}</td><td>${impEsc(r.desc)}</td><td>${impEsc(r.ncm)}</td><td style="text-align:right">${r.qtd ?? ''}</td><td style="text-align:right">${r.fob ?? ''}</td><td style="text-align:right">${r.cbm ?? ''}</td></tr>`).join('')}</tbody></table></div>
+            <p style="font-size:12px;color:var(--text3)">${rows.length} itens encontrados · FOB total ${impUSD(impSoma(rows.map(r => (r.qtd || 0) * (r.fob || 0))))}. Linhas de total são ignoradas.</p>
+            <div class="modal-actions"><span></span><button class="btn-modal-primary" id="impl-btn" onclick="impPlSalvar()" ${rows.length ? '' : 'disabled'}>Adicionar ${rows.length} itens</button></div>`, true);
+    }
+    async function impPlSalvar() {
+        const rows = impPlLinhas();
+        const proc = IMP.form.proc;
+        impOcupado('impl-btn', true, 'Salvando...');
+        try {
+            await impSeq(rows.map(r => () => notionCreate(IMP_DB.itens, {
+                'SKU': IMPP.title(r.sku || r.desc.slice(0, 40)),
+                'Processo': IMPP.rel(proc),
+                'Descrição': IMPP.text(r.desc),
+                'NCM': IMPP.text(r.ncm),
+                'Quantidade': IMPP.num(r.qtd),
+                'FOB Unit USD': IMPP.num(r.fob),
+                'CBM': IMPP.num(r.cbm)
+            })));
+            impFecharModal();
+            showToast('Packing list importado', `${rows.length} itens`, 'success');
+            await impIniciar(true);
+        } catch (e) {
+            impOcupado('impl-btn', false);
+            showToast('Erro ao importar', e.message, 'error');
+        }
+    }
+    async function impSalvarCustos(procId) {
+        const p = IMP.proc.find(x => x.id === procId);
+        const rows = impCusteio(p, impCalc(p));
+        try {
+            await impSeq(rows.map(r => () => notionUpdate(r.id, {
+                'Custo Unit R$': IMPP.num(Math.round(r.unit * 100) / 100)
+            })));
+            showToast('Custo unitário salvo', `${rows.length} SKUs`, 'success');
+            await impIniciar(true);
+        } catch (e) {
+            showToast('Erro ao salvar', e.message, 'error');
+        }
+    }
+    function impCopiarCustos(procId) {
+        const p = IMP.proc.find(x => x.id === procId);
+        const txt = impCusteio(p, impCalc(p)).map(r => `${r.sku}\t${r.unit.toFixed(2).replace('.', ',')}`).join('\n');
+        navigator.clipboard.writeText('SKU\tCusto unitário\n' + txt).then(() => showToast('Copiado', 'Cole no Excel ou no UpSeller', 'success'));
+    }
+
+    // ─── DOCUMENTOS ───────────────────────────────────────────
+    function impFormDoc(procId) {
+        IMP.form = {
+            tipo: 'doc',
+            proc: procId
+        };
+        impAbrirModal('Novo documento', `
+            <div class="fgroup-row">
+                <div class="fgroup"><label>Tipo</label><select id="impd-tipo">${
+        impOpts(IMP_DOC_TIPOS, 'PI')}</select></div>
+                <div class="fgroup"><label>Data</label><input type="date" id="impd-data" value="${impHoje()}"></div>
+            </div>
+            <div class="fgroup"><label>Nome</label><input id="impd-nome" placeholder="Ex.: PI SKIWAY 2026-118"></div>
+            <div class="fgroup"><label>Arquivo (até 3 MB)</label><input type="file" id="impd-arq" onchange="if(!document.getElementById('impd-nome').value)document.getElementById('impd-nome').value=this.files[0]?.name||''"></div>
+            <div class="fgroup"><label>…ou link (Google Drive, e-mail)</label><input id="impd-link" placeholder="https://"></div>
+            <div class="modal-actions"><span></span><button class="btn-modal-primary" id="impd-btn" onclick="impSalvarDoc()">Salvar documento</button></div>`
+
+
+
+
+        );
+    }
+    async function impSalvarDoc() {
+        const arq = document.getElementById('impd-arq').files[0];
+        const link = impVal('impd-link');
+        const nome = impVal('impd-nome')||arq?.name;
+        if (!arq && !link)
+            return showToast('Envie um arquivo ou cole um link', '', 'error');
+        impOcupado('impd-btn', true, 'Enviando...');
+        try {
+            const up = arq ? await impUpload(arq) : null;
+            const props = {
+                'Nome': IMPP.title(nome || 'Documento'),
+                'Processo': IMPP.rel(IMP.form.proc),
+                'Tipo': IMPP.sel(impVal('impd-tipo')),
+                'Data': IMPP.date(impVal('impd-data')),
+                'Link': IMPP.url(link)
+            };
+            if (up)
+                props['Arquivo'] = IMPP.file(up.id, up.nome);
+            await notionCreate(IMP_DB.docs, props);
+            impFecharModal();
+            showToast('Documento salvo', nome, 'success');
+            await impIniciar(true);
+        } catch (e) {
+            impOcupado('impd-btn', false);
+            showToast('Erro ao salvar documento', e.message, 'error');
+        }
+    }
+    async function impExcluirDoc(id) {
+        if (!confirm('Excluir este documento?'))
+            return;
+        await notionArchive(id);
+        await impIniciar(true);
+    }
+
+    document.getElementById('imp-modal').addEventListener('click', function(e) {
+        if (e.target === this)
+            impFecharModal();
+    });
+    document.getElementById('imp-det').addEventListener('click', function(e) {
+        if (e.target === this)
+            impFecharDet();
     });
     </script>
 
