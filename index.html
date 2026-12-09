@@ -10291,7 +10291,7 @@
 
     // leitura de propriedades do Notion
     const impTx = (p, k) => (p[k]?.title||p[k]?.rich_text || []).map(x => x.plain_text).join('');
-    const impN = (p, k) => (typeofp[k]?.number === 'number' ? p[k].number : null);
+    const impN = (p, k) => (typeof p [k]?.number === 'number' ? p[k].number : null);
     const impS = (p, k) => p[k]?.select?.name || '';
     const impD = (p, k) => p[k]?.date?.start || '';
     const impR = (p, k) => p[k]?.relation?.[0]?.id || '';
